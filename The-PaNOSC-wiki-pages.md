@@ -1,7 +1,5 @@
 ![PaNOSC logo](https://github.com/panosc-eu/panosc/raw/master/docs/images/logos/panosc.png "The PaNOSC logo")
 
-Welcome to the panosc wiki!
-
 ## Introduction
 The Photon and Neutron Open Science Cloud (PaNOSC) is a cluster which proposes to align the efforts of the existing and new photon and neutron sources to link up to the European Open Science Cloud.
 
