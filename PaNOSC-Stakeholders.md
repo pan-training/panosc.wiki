@@ -4,5 +4,5 @@ Employer | Surname | Name | Email | Telephone | Job Title | Picture | PaNOSC Rol
 ---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 ESRF| Bodera Sempere | Jordi | jordi.bodera@esrf.fr | +33 476 88 23 08 | Project Coordinator | ![IMG](https://raw.githubusercontent.com/panosc-eu/panosc/master/Work%20Packages/WP1%20Management/Stakeholders/Pictures/JBS.PNG) | Project Manager| Leader | - | - | - | - | - | - | - | - |
 ESRF| TEST | Tester| test@esrf.fr | - | tester| ![](https://raw.githubusercontent.com/panosc-eu/panosc/master/Work%20Packages/WP1%20Management/Stakeholders/Pictures/test.png) | -| Contributor| - | - | - | - | - | - | - | - |
-EuXFEL| Hans Fangohr | Jordi | - |  |  | ![IMG](https://raw.githubusercontent.com/panosc-eu/panosc/master/Work%20Packages/WP1%20Management/Stakeholders/Pictures/JBS.PNG) | Participant | Contributor | Contributor | Contributor | WP load | Contributor | Contributor | Contributor | Contributor | - |
+EuXFEL| Fangohr | Hans | - |  |  | ![IMG](https://fangohr.github.io/images/squareface2.jpeg) | Participant | Contributor | Contributor | Contributor | WP load | Contributor | Contributor | Contributor | Contributor | - |
 ESRF| Gotz| Andy| - | - | Software Group Head| <img link> | PaNOSC Coordinator| Contributor| Contributor| Contributor| Contributor| Contributor| Contributor| Contributor| Contributor| - |
