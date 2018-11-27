@@ -6,8 +6,8 @@ Employer | Surname | Name | PaNOSC Role | WP | Picture | Email | Telephone | Job
 ---|---|---|---|---|---|---|---|---|---|
 ESRF| Bodera Sempere | Jordi | Project Manager| WP1 (lead) | ![IMG](https://raw.githubusercontent.com/panosc-eu/panosc/master/Work%20Packages/WP1%20Management/Stakeholders/Pictures/JBS.PNG) | jordi.bodera@esrf.fr | +33 476 88 23 08 | Project Coordinator |   |
 ESRF| Götz| Andy| Project Coordinator | WP2 (lead), ALL (contributor) | ![IMG](https://raw.githubusercontent.com/panosc-eu/panosc/master/Work%20Packages/WP1%20Management/Stakeholders/Pictures/AndyGotz.jpg) | andy.gotz@esrf.fr | +33 476 88 21 31 | Software Group Head |  | 
-EuXFEL| Fangohr | Hans | PMC Member | WP4 (lead), ALL (contributor) | ![IMG](https://fangohr.github.io/images/squareface2.jpeg) | | | |  | 
 ESRF| Dimper| Rudolf | EC Member | ALL (contributor) | | dimper@esrf.fr| +33 476 88 20 55| Head of TI Division| | |
+EuXFEL| Fangohr | Hans | PMC Member | WP4 (lead), ALL (contributor) | ![IMG](https://fangohr.github.io/images/squareface2.jpeg) | | | |  | 
 CERIC-ERIC| Kolar| Jana | | | | jana.kolar@ceric-erik.eu | +39 040 375 8254 | Executive Director CERIC-ERIC | | |
 CERIC-ERIC| De Giacomo| Ornela| | | | ornela.degiacomo@ceric-eric.eu | +39 040 375 8534 | Deputy Executive Director Of CERIC-ERIC | | |
 CERIC-ERIC| Pugliese| Roberto| | WP7 (lead) | |roberto.pugliese@elettra.eu | +39 040 375 8028 | Deputy General Coordinator and Coordinator of IT at Elettra Sincrotrone Trieste | | | 
