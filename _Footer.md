@@ -1,0 +1,1 @@
+This project has receive funding from the European Union's Horizon 2020 research and innovation programme under grant agreement No 823852 ![EU flag](https://github.com/panosc-eu/panosc/blob/master/Work%20Packages/WP9%20Outreach%20and%20communication/images/logos/eu_flag_yellow_low.jpg)
