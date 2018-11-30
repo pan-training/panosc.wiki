@@ -16,3 +16,4 @@ CERIC-ERIC| Roccella| Dario| | | | dario.roccella@ceric-eric.eu | +39 040 375 84
 CERIC-ERIC| Carboni| Nicoletta| | WP9 (lead)  | | nicoletta.carboni@ceric-eric.eu | +39 040 375 8953 | Senior Communication Officer | | |
 ILL| Perrin| Jean-François| | WP6 (lead), ALL (contributor) | | perrin@ill.eu | | Head of IT Services | | |
 ILL| Hall| Jamie| | WP2, WP3, WP4, WP6 contributor | | hall@ill.eu | | Senior developer | | |
+EuXFEL| Fortmann-Grote | Carsten || WP5 (lead) | | | | | |
