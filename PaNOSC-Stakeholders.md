@@ -9,10 +9,10 @@ ESRF| Götz| Andy| Project Coordinator | WP2 (lead), ALL (contributor) | ![IMG](
 ESRF| Dimper| Rudolf | EC Member | ALL (contributor) | | dimper@esrf.fr| +33 476 88 20 55| Head of TI Division| | |
 ESS | Rod | Thomas |    | WP5 (contributor), WP8 (lead) | | thomas.rod@esss.se | +45 2550 3909 | Group Leader Data Reduction, Analysis & Modelling | | |
 EuXFEL| Fangohr | Hans | PMC Member | WP4 (lead), ALL (contributor) | ![IMG](https://fangohr.github.io/images/squareface2.jpeg) | | | |  | 
-CERIC-ERIC| Kolar| Jana | | | | jana.kolar@ceric-erik.eu | +39 040 375 8254 | Executive Director CERIC-ERIC | | |
+CERIC-ERIC| Kolar| Jana | EC Member | | | jana.kolar@ceric-erik.eu | +39 040 375 8254 | Executive Director CERIC-ERIC | | |
 CERIC-ERIC| De Giacomo| Ornela| | | | ornela.degiacomo@ceric-eric.eu | +39 040 375 8534 | Deputy Executive Director Of CERIC-ERIC | | |
 CERIC-ERIC| Pugliese| Roberto| | WP7 (lead) | |roberto.pugliese@elettra.eu | +39 040 375 8028 | Deputy General Coordinator and Coordinator of IT at Elettra Sincrotrone Trieste | | | 
-CERIC-ERIC| Roccella| Dario| | | | dario.roccella@ceric-eric.eu | +39 040 375 8413 | Project Officer | | | 
+CERIC-ERIC| Roccella| Dario| PMC Memeber | | | dario.roccella@ceric-eric.eu | +39 040 375 8413 | Project Officer | | | 
 CERIC-ERIC| Carboni| Nicoletta| | WP9 (lead)  | | nicoletta.carboni@ceric-eric.eu | +39 040 375 8953 | Senior Communication Officer | | |
 ILL| Perrin| Jean-François| | WP6 (lead), ALL (contributor) | | perrin@ill.eu | | Head of IT Services | | |
 ILL| Hall| Jamie| | WP2, WP3, WP4, WP6 contributor | | hall@ill.eu | | Senior developer | | |
