@@ -18,4 +18,4 @@ CERIC-ERIC| Roccella| Dario| PMC Memeber | | | dario.roccella@ceric-eric.eu | +3
 CERIC-ERIC| Carboni| Nicoletta| | WP9 (lead)  | | nicoletta.carboni@ceric-eric.eu | +39 040 375 8953 | Senior Communication Officer | | |
 ILL| Perrin| Jean-François| | WP6 (lead), ALL (contributor) | | perrin@ill.eu | | Head of IT Services | | |
 ILL| Hall| Jamie| | WP2, WP3, WP4, WP6 contributor | | hall@ill.eu | | Senior developer | | |
-ESS| Aulin | Petra | Project Coordinator| |https://avatars3.githubusercontent.com/u/44697240?s=400&u=2f814e305bca6c8405a156f2714cf70f8a7f71fc&v=4 | petra.aulin@esss.se | +35 25 50 39 04 | Project Coordinator |
+ESS| Aulin | Petra | Project Coordinator| |![IMG](https://avatars3.githubusercontent.com/u/44697240?s=400&u=2f814e305bca6c8405a156f2714cf70f8a7f71fc&v=4)| petra.aulin@esss.se | +35 25 50 39 04 | Project Coordinator |
