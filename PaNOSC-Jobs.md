@@ -30,3 +30,23 @@ PaNOSC Jobs
 
 @ CERIC-ERIC
 ------------
+
+1. **Computational Scientist – Simulations and Virtual Labs**
+
+https://www.ceric-eric.eu/2018/11/30/computational-scientist-simulations-and-virtual-labs/
+
+2. **System Administrator – European Open Science Cloud**
+
+https://www.ceric-eric.eu/2018/11/30/system-administrator-european-open-science-cloud/
+
+3. **Software Engineer – Databases and Web development**
+
+https://www.ceric-eric.eu/2018/11/30/software-engineer-databases-and-web-development/
+
+4. **Software Engineer – Beamline Control Systems**
+
+https://www.ceric-eric.eu/2018/11/30/software-engineer-beamline-control-systems/
+
+5. **Software Engineer – Scientific Computing**
+
+https://www.ceric-eric.eu/2018/11/30/job-offer-for-a-software-engineer-scientific-computing/
