@@ -13,3 +13,5 @@ CERIC-ERIC| De Giacomo| Ornela| | | | ornela.degiacomo@ceric-eric.eu | +39 040 3
 CERIC-ERIC| Pugliese| Roberto| | WP7 (lead) | |roberto.pugliese@elettra.eu | +39 040 375 8028 | Deputy General Coordinator and Coordinator of IT at Elettra Sincrotrone Trieste | | | 
 CERIC-ERIC| Roccella| Dario| | | | dario.roccella@ceric-eric.eu | +39 040 375 8413 | Project Officer | | | 
 CERIC-ERIC| Carboni| Nicoletta| | WP9 (lead)  | | nicoletta.carboni@ceric-eric.eu | +39 040 375 8953 | Senior Communication Officer | | |
+ILL| Perrin| Jean-François| | WP6 (lead)  | | perrin@ill.eu | | Head of IT Services | | |
+ILL| Hall| Jamie| | WP2, WP4 contributor | | hall@ill.eu | | Senior developer | | |
