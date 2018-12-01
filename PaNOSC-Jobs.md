@@ -6,11 +6,11 @@ PaNOSC Jobs
 
 1. **Python software engineer for OASYS**  (WP5):
 
-    https://twitter.com/i/web/status/1050712013914161152
+    applications @ [ESRF jobs](https://esrf.gestmax.eu/1305/1/python-software-engineer/en_US?backlink=search)
 
 2. **Web developer for visualisation + Jupyter** (WP4): 
 
-    applications open December 2018
+    applications @ [ESRF jobs](https://esrf.gestmax.eu/1309/1/software-engineer-for-web-data-analysis/en_US?backlink=search)
 
 @ EuXFEL
 --------
