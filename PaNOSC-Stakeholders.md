@@ -12,11 +12,13 @@ ESS | Rod | Thomas |    | WP5 (contributor), WP8 (lead) | | thomas.rod@esss.se 
 EuXFEL| Fangohr | Hans | PMC Member | WP4 (lead), ALL (contributor) | ![IMG](https://fangohr.github.io/images/squareface2.jpeg) | | | |  | 
 EuXFEL| Brockhauser | Sandor | EC Member | ALL (contributor) | ![IMG](https://scholar.google.com/citations?view_op=view_photo&user=MksszTMAAAAJ&citpid=2) | sandor.brockhauser xfel.eu | +49 40 8998 6776 | Group Leader Control and Analysis Software |  |
 EuXFEL| Fortmann-Grote | Carsten || WP5 (lead) | | | | | |
-CERIC-ERIC| Kolar| Jana | EC Member | | | jana.kolar@ceric-erik.eu | +39 040 375 8254 | Executive Director CERIC-ERIC | | |
+CERIC-ERIC| Kolar| Jana | EC Member | | | jana.kolar@ceric-eric.eu | +39 040 375 8254 | Executive Director CERIC-ERIC | | |
 CERIC-ERIC| De Giacomo| Ornela| | | | ornela.degiacomo@ceric-eric.eu | +39 040 375 8534 | Deputy Executive Director Of CERIC-ERIC | | |
 CERIC-ERIC| Pugliese| Roberto| | WP7 (lead) | |roberto.pugliese@elettra.eu | +39 040 375 8028 | Deputy General Coordinator and Coordinator of IT at Elettra Sincrotrone Trieste | | | 
-CERIC-ERIC| Roccella| Dario| PMC Memeber | | | dario.roccella@ceric-eric.eu | +39 040 375 8413 | Project Officer | | | 
+CERIC-ERIC| Roccella| Dario| PMC Member | | | dario.roccella@ceric-eric.eu | +39 040 375 8413 | Project Officer | | | 
 CERIC-ERIC| Carboni| Nicoletta| | WP9 (lead)  | | nicoletta.carboni@ceric-eric.eu | +39 040 375 8953 | Senior Communication Officer | | |
 ILL| Perrin| Jean-François| | WP6 (lead), ALL (contributor) | | perrin@ill.eu | | Head of IT Services | | |
 ILL| Hall| Jamie| | WP2, WP3, WP4, WP6 contributor | | hall@ill.eu | | Senior developer | | |
 ESS| Aulin | Petra | Project Coordinator|ALL ESS coordinator|![IMG](https://avatars3.githubusercontent.com/u/44697240?s=400&u=2f814e305bca6c8405a156f2714cf70f8a7f71fc&v=4)| petra.aulin@esss.se | +35 25 50 39 04 | Project Coordinator |
+ELI-DC| Gliksohn| Florian| PMC Member| | | florian.gliksohn@eli-laser.eu | +420 774 929 347 | Associate Director | | |
+ELI-DC| Weeks| Allen| EC Member| | | allen.weeks@eli-laser.eu | +36 30 781 3081‬ | Director General | | |
