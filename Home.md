@@ -1,14 +1,15 @@
-![PaNOSC logo](https://github.com/panosc-eu/panosc/blob/master/Work%20Packages/WP9%20Outreach%20and%20communication/images/logos/panosc_logo_512x175.png "The PaNOSC logo")
+****![PaNOSC logo](https://github.com/panosc-eu/panosc/blob/master/Work%20Packages/WP9%20Outreach%20and%20communication/images/logos/panosc_logo_512x175.png "The PaNOSC logo")
 
 ## Introduction
 The Photon and Neutron Open Science Cloud (PaNOSC) is a cluster which proposes to align the efforts of the existing and new photon and neutron sources to link up to the European Open Science Cloud.
 
 ## News
 
-PaNOSC officially starts the 1 December 2018 - [PaNOSC kickoff meeting](https://indico.esrf.fr/indico/event/19/) is the 15+16 January 2019. Registration is open - please register if you are planning on attending!
+### **PaNOSC officially starts the 1 December 2018 !!!**
 
 ![PaNOSC kickoff](https://github.com/panosc-eu/panosc/blob/master/Work%20Packages/WP9%20Outreach%20and%20communication/images/kickoff_512x279.jpg "Kickoff")
 
+[PaNOSC kickoff meeting](https://indico.esrf.fr/indico/event/19/) is the 15+16 January 2019. Registration is open - please register if you are planning on attending!
 ## Partners
 The cluster is composed of photon and neutron research infrastructures that belong to the [European Strategic Forum of Research Infrastructures (ESFRI](https://www.esfri.eu)) or the [European Consortium of Research Infrastructures (ERIC)](https://ec.europa.eu/research/infrastructures/index.cfm?pg=eric):
 * [European Synchrotron Radiation Facility (ESRF)](http://www.esrf.fr))
