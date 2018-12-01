@@ -1,10 +1,10 @@
-****![PaNOSC logo](https://github.com/panosc-eu/panosc/blob/master/Work%20Packages/WP9%20Outreach%20and%20communication/images/logos/panosc_logo_512x175.png "The PaNOSC logo")
+![PaNOSC logo](https://github.com/panosc-eu/panosc/blob/master/Work%20Packages/WP9%20Outreach%20and%20communication/images/logos/panosc_logo_512x175.png "The PaNOSC logo")
 
-## Introduction
-The Photon and Neutron Open Science Cloud (PaNOSC) is a cluster which proposes to align the efforts of the existing and new photon and neutron sources to link up to the European Open Science Cloud.
+The Photon and Neutron Open Science Cloud (PaNOSC) is a cluster of ESFRI Research Institutes which proposes to align the efforts of the existing and new photon and neutron sources to make FAIR data a reality and link up to the European Open Science Cloud. 
+
+PaNOSC is financed by the European Union's Horizon 2020 research and innovation programme INFRAEOSC-04 call under grant agreement No 823852.
 
 ## News
-
 ### **PaNOSC officially kicked off the 1 December 2018 !!!**
 
 ![PaNOSC kickoff](https://github.com/panosc-eu/panosc/blob/master/Work%20Packages/WP9%20Outreach%20and%20communication/images/kickoff_512x279.jpg "Kickoff")
@@ -12,6 +12,7 @@ The Photon and Neutron Open Science Cloud (PaNOSC) is a cluster which proposes t
 The [PaNOSC kickoff meeting](https://indico.esrf.fr/indico/event/19/) is the **15+16 January 2019** at the [ESRF](https://www.esrf.eu). 
 
 Registration is open - please [register](https://indico.esrf.fr/indico/event/19/registration/) if you are planning on attending!
+
 ## Partners
 The cluster is composed of photon and neutron research infrastructures that belong to the [European Strategic Forum of Research Infrastructures (ESFRI](https://www.esfri.eu)) or the [European Consortium of Research Infrastructures (ERIC)](https://ec.europa.eu/research/infrastructures/index.cfm?pg=eric):
 * [European Synchrotron Radiation Facility (ESRF)](http://www.esrf.fr))
@@ -33,8 +34,8 @@ The cluster is composed of photon and neutron research infrastructures that belo
 * Share the outcomes with the national RIs who are observers in the proposal and the community at large to promote the adoption of FAIR data principles, data stewardship and the EOSC.
 
 ## The PaNOSC proposal
-The PaNOSC proposal was submitted on March 20. 2018 in response to the EU Horizon2020 Call for Proposals [INFRAEOSC-04-2018](https://ec.europa.eu/research/participants/portal/desktop/en/opportunities/h2020/topics/infraeosc-04-2018.html). The proposal is public and can be found here: <INSERT LINK>.
+The PaNOSC proposal was submitted on March 20. 2018 in response to the EU Horizon2020 Call for Proposals [INFRAEOSC-04-2018](https://ec.europa.eu/research/participants/portal/desktop/en/opportunities/h2020/topics/infraeosc-04-2018.html). 
 
 ## Contacts
-For general inquiries about PaNOSC please submit an [issue to this project](https://github.com/panosc-eu/panosc/issues) or send an email to <info@panosc.eu>.
+For general inquiries about PaNOSC please submit an [issue to this project](https://github.com/panosc-eu/panosc/issues) or send an email to <panosc@esrf.fr>.
 
