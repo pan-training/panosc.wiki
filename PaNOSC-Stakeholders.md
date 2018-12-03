@@ -22,3 +22,34 @@ ILL| Hall| Jamie| | WP2, WP3, WP4, WP6 contributor | | hall@ill.eu | | Senior de
 ESS| Aulin | Petra | Project Coordinator|ALL ESS coordinator|![IMG](https://avatars3.githubusercontent.com/u/44697240?s=400&u=2f814e305bca6c8405a156f2714cf70f8a7f71fc&v=4)| petra.aulin@esss.se | +35 25 50 39 04 | Project Coordinator |
 ELI-DC| Gliksohn| Florian| PMC Member| | | florian.gliksohn@eli-laser.eu | +420 774 929 347 | Associate Director | | |
 ELI-DC| Weeks| Allen| EC Member| | | allen.weeks@eli-laser.eu | +36 30 781 3081‬ | Director General | | |
+
+
+
+***
+
+Summary table with Executive and Project Management committee members:
+
+| Partner | Project Management Committee Member  | Executive Committee Member |
+| ------- | ------------------------------------------- | -------------------------------  |
+| ESRF | Andy Gotz | Rudolf Dimper |
+| ILL | _Jean-Francois Perrin ?_ |  |
+| EuXFEL | Hans Fangohr  |  Sandor Brokhauser |
+| ELI-DC | Florian Gliksohn | Allen Weeks |
+| ESS |  |  Jonathan Taylor |
+| CERIC-ERIC | Dario Roccella | Jana Kolar  |
+| EGI | Diego Scardaci | Tiziana Ferrari |
+
+
+Summary table with WP leaders:
+
+| Work Package | Leader | Partner |
+| ------------ | ------ | ------- |
+| WP1 - Management | Jordi Bodera | ESRF |
+| WP2 - Data Policy and Stewardship | Andy Gotz | ESRF |
+| WP3 - Data Catalog Services | Tobias Ritcher | ESS |
+| WP4 - Data Analysis Services | Hans Fangohr | XFEL.eu |
+| WP5 - VIrtual Neutron and x-raY Laboratory (VINYL) | Carsten Fortmann-Grote | XFEL.eu |
+| WP6 - EOSC Integration | Jean-François Perrin | ILL |
+| WP7 - Sustainibility | Roberto Pugliese | CERIC-ERIC |
+| WP8 - Staff and User Training | Thomas Rod | ESS |
+| WP9 - Outreach/Communication and Dissemination/Impact | Nicoletta Carboni |
