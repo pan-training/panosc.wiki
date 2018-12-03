@@ -52,4 +52,4 @@ Summary table with WP leaders:
 | WP6 - EOSC Integration | Jean-François Perrin | ILL |
 | WP7 - Sustainibility | Roberto Pugliese | CERIC-ERIC |
 | WP8 - Staff and User Training | Thomas Rod | ESS |
-| WP9 - Outreach/Communication and Dissemination/Impact | Nicoletta Carboni |
+| WP9 - Outreach/Communication and Dissemination/Impact | Nicoletta Carboni | CERIC-ERIC |
