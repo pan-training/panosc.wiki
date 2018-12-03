@@ -10,6 +10,8 @@ ESRF| Dimper| Rudolf | EC Member | ALL (contributor) | | dimper@esrf.fr| +33 476
 ESRF| Sanchez del Rio| Manuel |  | WP5 (contributor) | | srio@esrf.eu| +33 476 88 25 13| Engineer| | |
 ESRF| de Maria Antolinos| Alejandro |  |  | | demariaa@esrf.fr| | Data Manager| | |
 ESS | Rod | Thomas |    | **WP8 (lead)**, WP5 (contributor) | | thomas.rod@esss.se | +45 2550 3909 | Group Leader Data Reduction, Analysis & Modelling | | |
+ESS | Richter | Tobias |    | **WP3 (lead)** | | tobias.richter@esss.se | +46 72 1792 314 | Group Leader Experiment Control and Data Curation | | |
+ESS| Aulin | Petra | Project Coordinator|ALL ESS coordinator|![IMG](https://avatars3.githubusercontent.com/u/44697240?s=400&u=2f814e305bca6c8405a156f2714cf70f8a7f71fc&v=4)| petra.aulin@esss.se | +35 25 50 39 04 | Project Coordinator |
 EuXFEL| Fangohr | Hans | PMC Member | **WP4 (lead)**, ALL (contributor) | ![IMG](https://fangohr.github.io/images/squareface2.jpeg) | | | |  | 
 EuXFEL| Brockhauser | Sandor | EC Member | ALL (contributor) | ![IMG](https://scholar.google.com/citations?view_op=view_photo&user=MksszTMAAAAJ&citpid=2) | sandor.brockhauser xfel.eu | +49 40 8998 6776 | Group Leader Control and Analysis Software |  |
 EuXFEL| Fortmann-Grote | Carsten || **WP5 (lead)** | | | | | |
@@ -20,11 +22,8 @@ CERIC-ERIC| Roccella| Dario| PMC Member | | | dario.roccella@ceric-eric.eu | +39
 CERIC-ERIC| Carboni| Nicoletta| | **WP9 (lead)**  | | nicoletta.carboni@ceric-eric.eu | +39 040 375 8953 | Senior Communication Officer | | |
 ILL| Perrin| Jean-François| | **WP6 (lead)**, ALL (contributor) | | perrin@ill.eu | | Head of IT Services | | |
 ILL| Hall| Jamie| | WP2, WP3, WP4, WP6 contributor | | hall@ill.eu | | Senior developer | | |
-ESS| Aulin | Petra | Project Coordinator|ALL ESS coordinator|![IMG](https://avatars3.githubusercontent.com/u/44697240?s=400&u=2f814e305bca6c8405a156f2714cf70f8a7f71fc&v=4)| petra.aulin@esss.se | +35 25 50 39 04 | Project Coordinator |
 ELI-DC| Gliksohn| Florian| PMC Member| | | florian.gliksohn@eli-laser.eu | +420 774 929 347 | Associate Director | | |
 ELI-DC| Weeks| Allen| EC Member| | | allen.weeks@eli-laser.eu | +36 30 781 3081‬ | Director General | | |
-
-
 
 ***
 
@@ -47,10 +46,10 @@ Summary table with WP leaders:
 | ------------ | ------ | ------- |
 | WP1 - Management | Jordi Bodera | ESRF |
 | WP2 - Data Policy and Stewardship | Andy Gotz | ESRF |
-| WP3 - Data Catalog Services | Tobias Ritcher | ESS |
+| WP3 - Data Catalog Services | Tobias Richter | ESS |
 | WP4 - Data Analysis Services | Hans Fangohr | XFEL.eu |
 | WP5 - VIrtual Neutron and x-raY Laboratory (VINYL) | Carsten Fortmann-Grote | XFEL.eu |
 | WP6 - EOSC Integration | Jean-François Perrin | ILL |
-| WP7 - Sustainibility | Roberto Pugliese | CERIC-ERIC |
+| WP7 - Sustainability | Roberto Pugliese | CERIC-ERIC |
 | WP8 - Staff and User Training | Thomas Rod | ESS |
 | WP9 - Outreach/Communication and Dissemination/Impact | Nicoletta Carboni | CERIC-ERIC |
