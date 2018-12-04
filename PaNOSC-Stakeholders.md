@@ -24,12 +24,14 @@ ILL| Perrin| Jean-François| | **WP6 (lead)**, ALL (contributor) | | perrin@ill.
 ILL| Hall| Jamie| | WP2, WP3, WP4, WP6 contributor | | hall@ill.eu | | Senior developer | | |
 ELI-DC| Gliksohn| Florian| PMC Member| | | florian.gliksohn@eli-laser.eu | +420 774 929 347 | Associate Director | | |
 ELI-DC| Weeks| Allen| EC Member| | | allen.weeks@eli-laser.eu | +36 30 781 3081‬ | Director General | | |
+EGI| Ferrari| Tiziana| EC Member| | | Tiziana.Ferrari@egi.eu| 
 
 ***
 
 Summary table with Executive and Project Management committee members:
 
-| Partner | Project Management Committee Member  | Executive Committee Member |
+| Partner | Project Management Committee Member  | Executive Committee Member | 0031.6.30372691 | Technical Director| | |
+
 | ------- | ------------------------------------------- | -------------------------------  |
 | ESRF | Andy Gotz | Rudolf Dimper |
 | ILL | _Jean-Francois Perrin ?_ |  |
