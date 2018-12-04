@@ -2,12 +2,13 @@ PaNOSC will work closely with the non-ESFRI members of the Photon and Neutron co
 
 Table of Observers:
 
-| Institute | status| Member |
+| Institute |Status| Member |
 | ------------ | ------ | ------- |
-| Diamond Light Source | accepted | Mark Heron|
-| Soleil | accepted | Brigitte Gagey|
-| ALBA | accepted | Vicente Rey|
-| DESY | invited | |
-| HZB | invited | |
-| LLB | invited | 
-| MAX-IV | invited | |
+| **DLS **| accepted | **Mark Heron**|
+| **SOLEIL**| accepted | **Brigitte Gagey**|
+| **ALBA **| accepted | **Vicente Rey**|
+| **SOLARIS **| invited | |
+| **DESY **| invited | |
+| **MAX-IV** | invited | |
+| **HZB **| invited | |
+| **LLB **| invited | 
