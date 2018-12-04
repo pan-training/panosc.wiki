@@ -41,8 +41,7 @@ STFC| Matthew| Brian| WP Participant| WP6| | brian.matthews@stfc.ac.uk| | |
 
 Summary table with Executive and Project Management committee members:
 
-| Partner | Project Management Committee Member  | Executive Committee Member | 0031.6.30372691 | Technical Director| | |
-
+| Partner | Project Management Committee Member  | Executive Committee Member | 
 | ------- | ------------------------------------------- | -------------------------------  |
 | ESRF | Andy Gotz | Rudolf Dimper |
 | ILL | _Jean-Francois Perrin ?_ |  |
