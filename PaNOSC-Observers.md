@@ -7,8 +7,12 @@ PaNOSC will work closely with the non-ESFRI members of the Photon and Neutron co
 | **DLS** | accepted | **Mark Heron** |
 | **SOLEIL** | accepted | **Brigitte Gagey** |
 | **ALBA** | accepted | **Vicente Rey** |
-| **SOLARIS** | invited | |
+| **SOLARIS** | accepted | **Miroslaw Burzynski** |
+| **MAX-IV** | accepted | **Darren Spruce** |
+| **HZB** | accepted | **Ants Finke** |
+| **PSI** | accepted | **Gerd Mann** |
 | **DESY** | invited | |
-| **MAX-IV** | invited | |
-| **HZB** | invited | |
+| **FRMII** | invited | |
+| **ISIS** | invited | |
+| **HZDR** | invited | |
 | **LLB** | invited | 
