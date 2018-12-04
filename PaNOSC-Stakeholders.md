@@ -28,6 +28,9 @@ EGI| Ferrari| Tiziana| EC Member| | | Tiziana.Ferrari@egi.eu| +31 6 3037 2691 | 
 EGI| Scardaci| Diego| WP Participant| WP6| | diego.scardaci@egi.eu| | User Support Team | | 
 EGI| La Rocca| Giuseppe| WP Participant| WP6| | giuseppe.larocca@egi.eu| | User Support Team | | 
 DESY| Guelzow| Volker| WP Participant| WP6 | | volker.guelzow@desy.de| | |
+DESY| Fuhrmann| Patrick| WP Participant| WP6 | | patrick.fuhrmann@desy.de| +49 40 8998 4474| Head of IT Project Office| |
+DESY| Schuh| Michael| WP Participant| WP6 | | michael.schuh@desy.de|+49 40 8998 2316 | System Analyst| |
+DESY| Kemp | Yves | WP Participant| WP6 | | yves.kemp@desy.de| +49 40 8998 2318| Head of Systems| |
 CESNET| Ruda| Mirek| WP Participant| WP6| | ruda@ics.muni.cz| | |
 STFC| Collier| Ian| WP Participant| WP6| | ian.collier@stfc.ac.uk| | |
 STFC| Matthew| Brian| WP Participant| WP6| | brian.matthews@stfc.ac.uk| | |
