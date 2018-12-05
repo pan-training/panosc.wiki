@@ -47,7 +47,7 @@ Summary table with Executive Board and Project Management committee members:
 | ILL | _Jean-Francois Perrin ?_ |  |
 | EuXFEL | Hans Fangohr  |  Sandor Brokhauser |
 | ELI-DC | Florian Gliksohn | Allen Weeks |
-| ESS |  |  Jonathan Taylor |
+| ESS | Petra Aulin |  Jonathan Taylor |
 | CERIC-ERIC | Dario Roccella | Jana Kolar  |
 | EGI | Diego Scardaci | Tiziana Ferrari |
 
