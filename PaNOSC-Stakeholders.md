@@ -33,7 +33,7 @@ DESY| Schuh| Michael| WP Participant| WP6 | | michael.schuh@desy.de|+49 40 8998 
 DESY| Kemp | Yves | WP Participant| WP6 | | yves.kemp@desy.de| +49 40 8998 2318| Head of Systems| |
 CESNET| Ruda| Mirek| WP Participant| WP6| | ruda@ics.muni.cz| | |
 STFC| Collier| Ian| WP Participant| WP6| | ian.collier@stfc.ac.uk| | |
-STFC| Matthew| Brian| WP Participant| WP6| | brian.matthews@stfc.ac.uk| | |
+STFC| Matthews| Brian| WP Participant| WP6| | brian.matthews@stfc.ac.uk| | |
 
  
 
