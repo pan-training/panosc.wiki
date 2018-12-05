@@ -11,7 +11,7 @@ ESRF| Sanchez del Rio| Manuel |  | WP5 (contributor) | | srio@esrf.eu| +33 476 8
 ESRF| de Maria Antolinos| Alejandro |  |  | | demariaa@esrf.fr| | Data Manager| | |
 ESS | Rod | Thomas |    | **WP8 (lead)**, WP5 (contributor) | | thomas.rod@esss.se | +45 2550 3909 | Group Leader Data Reduction, Analysis & Modelling | | |
 ESS | Richter | Tobias |    | **WP3 (lead)** | | tobias.richter@esss.se | +46 72 1792 314 | Group Leader Experiment Control and Data Curation | | |
-ESS| Aulin | Petra | |ALL ESS coordinator|![IMG](https://avatars3.githubusercontent.com/u/44697240?s=400&u=2f814e305bca6c8405a156f2714cf70f8a7f71fc&v=4)| petra.aulin@esss.se | +35 25 50 39 04 | Project Coordinator |
+ESS| Aulin | Petra |PMC Member |ALL ESS coordinator|![IMG](https://avatars3.githubusercontent.com/u/44697240?s=400&u=2f814e305bca6c8405a156f2714cf70f8a7f71fc&v=4)| petra.aulin@esss.se | +35 25 50 39 04 | Project Coordinator |
 EuXFEL| Fangohr | Hans | PMC Member | **WP4 (lead)**, ALL (contributor) | ![IMG](https://fangohr.github.io/images/squareface2.jpeg) | | | |  | 
 EuXFEL| Brockhauser | Sandor | EB Member | ALL (contributor) | ![IMG](https://scholar.google.com/citations?view_op=view_photo&user=MksszTMAAAAJ&citpid=2) | sandor.brockhauser xfel.eu | +49 40 8998 6776 | Group Leader Control and Analysis Software |  |
 EuXFEL| Fortmann-Grote | Carsten || **WP5 (lead)** | | | | | |
