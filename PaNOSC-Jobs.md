@@ -1,5 +1,5 @@
-PaNOSC Jobs
-===========
+PaNOSC Jobs Open
+================
 
 @ ESRF
 ------
@@ -18,15 +18,6 @@ https://esrf.gestmax.eu/1309/1/software-engineer-for-web-data-analysis/en_US
 1. **Software Engineer for Open Science Cloud Development** (WP4):
 
     applications @  [https://www.xfel.eu/careers/open_positions](https://www.xfel.eu/careers/open_positions/index_eng.html?joboffer_details=e80916&record_pos=37)
-
-@ ILL
------
-
-@ ELI
------
-
-@ ESS
------
 
 @ CERIC-ERIC
 ------------
@@ -50,3 +41,35 @@ https://www.ceric-eric.eu/2018/11/30/software-engineer-beamline-control-systems/
 5. **Software Engineer – Scientific Computing**
 
 https://www.ceric-eric.eu/2018/11/30/job-offer-for-a-software-engineer-scientific-computing/
+
+@ ILL
+-----
+
+@ ELI
+-----
+
+@ ESS
+-----
+
+PaNOSC Jobs Filled
+==================
+
+the following PaNOSC jobs have been filled:
+
+@ ESRF
+------
+
+@ EuXFEL
+------
+
+@ CERIC-ERIC
+------------
+
+@ ESS
+-----
+
+@ ILL
+-----
+
+@ ELI
+------
