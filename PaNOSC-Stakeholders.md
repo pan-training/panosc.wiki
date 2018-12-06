@@ -34,8 +34,9 @@ DESY| Kemp | Yves | WP Participant| WP6 | | yves.kemp@desy.de| +49 40 8998 2318|
 CESNET| Ruda| Mirek| WP Participant| WP6| | ruda@ics.muni.cz| | |
 STFC| Collier| Ian| WP Participant| WP6| | ian.collier@stfc.ac.uk| | |
 STFC| Matthews| Brian| WP Participant| WP6| | brian.matthews@stfc.ac.uk| | |
+ELI-ALPS| Gaizer| Tamás| | ALL (contributor) | | tamas.gaizer@eli-alps.hu| +36 30 750 2030| Head of General IT Department| | 
+ELI-ALPS| Schrettner| Lajos | | ALL (contributor) | | lajos.schrettner@eli-alps.hu| +36 70 374 8487| Software Engineering Group Leader| | 
 
- 
 
 ***
 
