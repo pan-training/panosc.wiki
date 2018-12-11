@@ -5,6 +5,16 @@ The Photon and Neutron Open Science Cloud (PaNOSC) is a cluster of ESFRI Researc
 PaNOSC is financed by the European Union's Horizon 2020 research and innovation programme INFRAEOSC-04 call under grant agreement No 823852.
 
 ## News
+### **PaNOSC present at LaserLab meeting on Data Management and Open Data**
+
+![PaNOSC kickoff](https://github.com/panosc-eu/panosc/blob/master/Work%20Packages/WP9%20Outreach%20and%20communication/images/IST_512x288.jpg "IST in Lisbon")
+
+PaNOSC was represented at the [Workshop on Data Handling and Open Data](https://www.laserlab-europe.eu/events-1/laserlab-events/2018/7-december-data-handling-lisbon) held on the 7 December 2018 in Lisbon, Portugal. PaNOSC members gave 3 talks:
+
+* [PaNOSC – Photon and Neutron Open Science Cloud](https://www.laserlab-europe.eu/events-1/laserlab-events/2018/documents-2018/panosc-2013-photon-and-neutron-open-science-cloud-andy-gotz) by Andy Götz (ESRF)
+* [Planning ahead data management at ELI – state-of-play and open questions](https://www.laserlab-europe.eu/events-1/laserlab-events/2018/documents-2018/planning-ahead-data-management-at-eli-florian-gliksohn) by Florian Gliksohn (ELI-DC)
+* [Making FAIR data a reality – Reflections on ESRF’s experience](https://www.laserlab-europe.eu/events-1/laserlab-events/2018/documents-2018/making-fair-data-a-reality-2013-reflections-on-esrf2019s-experience-andy-gotz) by Andy Götz (ESRF)
+
 ### **PaNOSC officially kicked off the 1 December 2018 !!!**
 
 ![PaNOSC kickoff](https://github.com/panosc-eu/panosc/blob/master/Work%20Packages/WP9%20Outreach%20and%20communication/images/kickoff_512x279.jpg "Kickoff")
