@@ -11,7 +11,7 @@ PaNOSC will work closely with the non-ESFRI members of the Photon and Neutron co
 | **MAX-IV** | accepted | **Darren Spruce** |
 | **HZB** | accepted | **Ants Finke** |
 | **PSI** | accepted | **Gerd Mann** |
-| **DESY** | invited | |
+| **DESY** | accepted | **Volker Gülzow** |
 | **FRMII** | invited | |
 | **ISIS** | invited | |
 | **HZDR** | invited | |
