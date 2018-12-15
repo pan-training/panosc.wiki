@@ -15,4 +15,4 @@ PaNOSC will work closely with the non-ESFRI members of the Photon and Neutron co
 | **FRMII** | invited | |
 | **ISIS** | invited | |
 | **HZDR** | invited | |
-| **LLB** | invited | 
+| **LLB** | invited | **Emiljana Jorgji** |
