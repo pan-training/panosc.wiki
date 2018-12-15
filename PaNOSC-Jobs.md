@@ -59,6 +59,11 @@ the following PaNOSC jobs have been filled:
 @ ESRF
 ------
 
+1. **Project coordinator** (ALL)
+2. **Project manager** (WP1)
+3. **Data manager** (WP2 + WP3 + WP4)
+4. **Data management engineer**  (WP2 + WP3 + WP6)
+
 @ EuXFEL
 ------
 
