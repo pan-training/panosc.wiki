@@ -54,7 +54,7 @@ https://www.ceric-eric.eu/2018/11/30/job-offer-for-a-software-engineer-scientifi
 PaNOSC Jobs Filled
 ==================
 
-the following PaNOSC jobs have been filled:
+the following posts dedicated to working fulltime or for a significant part of their time for PaNOSC have been filled:
 
 @ ESRF
 ------
@@ -63,6 +63,7 @@ the following PaNOSC jobs have been filled:
 2. **Project manager** (WP1)
 3. **Data manager** (WP2 + WP3 + WP4)
 4. **Data management engineer**  (WP2 + WP3 + WP6)
+5. **Data scientist** (WP3 + WP4 + WP5)
 
 @ EuXFEL
 ------
