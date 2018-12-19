@@ -46,7 +46,7 @@ Summary table with Executive Board and Project Management committee members:
 | ------- | ------------------------------------------- | -------------------------------  |
 | ESRF | Andy Gotz | Rudolf Dimper ✔ |
 | ILL | _Jean-Francois Perrin ?_ | Mark Johnson ✔ |
-| EuXFEL | Hans Fangohr  |  Sandor Brokhauser |
+| EuXFEL | Hans Fangohr  |  Thomas Tschentscher ✔ |
 | ELI-DC | Florian Gliksohn | Allen Weeks |
 | ESS | Petra Aulin |  Jonathan Taylor ✔ |
 | CERIC-ERIC | Dario Roccella | Jana Kolar ✔ |
