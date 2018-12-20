@@ -12,8 +12,8 @@ PaNOSC will work closely with the non-ESFRI members of the Photon and Neutron co
 | **HZB** | accepted | **Ants Finke** |
 | **PSI** | accepted | **Gerd Mann** |
 | **DESY** | accepted | **Volker Gülzow** |
+| **KIT** | accepted | **Wolfgang Mexner**|
+| **LLB** | accepted | **Emiljana Jorgji** |
 | **FRMII** | invited | |
 | **ISIS** | invited | |
 | **HZDR** | invited | |
-| **LLB** | invited | **Emiljana Jorgji** |
-| **ANKA** | invited | **Wolfgang Mexner** |
