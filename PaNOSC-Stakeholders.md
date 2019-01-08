@@ -20,7 +20,7 @@ CERIC-ERIC| De Giacomo| Ornela| | | | ornela.degiacomo@ceric-eric.eu | +39 040 3
 CERIC-ERIC| Pugliese| Roberto| | **WP7 (lead)** | |roberto.pugliese@elettra.eu | +39 040 375 8028 | Deputy General Coordinator and Coordinator of IT at Elettra Sincrotrone Trieste | | | 
 CERIC-ERIC| Roccella| Dario| PMC Member | | | dario.roccella@ceric-eric.eu | +39 040 375 8413 | Project Officer | | | 
 CERIC-ERIC| Carboni| Nicoletta| | **WP9 (lead)**  | | nicoletta.carboni@ceric-eric.eu | +39 040 375 8953 | Senior Communication Officer | | |
-CERIC-ERIC| Bagdhadi| Salma| | | | salma.bagdhadi@ceric-eric.eu | +39 040 375 8808 | Communication Officer | | |
+CERIC-ERIC| Baghdadi| Salma| | | | salma.baghdadi@ceric-eric.eu | +39 040 375 8808 | Communication Officer | | |
 ILL| Perrin| Jean-François| | **WP6 (lead)**, ALL (contributor) | | perrin@ill.eu | | Head of IT Services | | |
 ILL| Hall| Jamie| | WP2, WP3, WP4, WP6 contributor | | hall@ill.eu | | Senior developer | | |
 ELI-DC| Gliksohn| Florian| PMC Member| | | florian.gliksohn@eli-laser.eu | +420 774 929 347 | Associate Director | | |
