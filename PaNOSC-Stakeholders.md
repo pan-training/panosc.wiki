@@ -15,6 +15,8 @@ ESS| Aulin | Petra |PMC Member |ALL ESS coordinator|![IMG](https://avatars3.gith
 ESS| Taylor | Jonathan |EB Member |WP 2, WP 7 (contributor)| | jonathan.taylor@esss.se | +46 707 87 81 08 | Head of DMSC |
 ESS| Murphy | Gareth | WP Participant |WP 3 (contributor)| | gareth.murphy@esss.se | | Data Curation Scientist|
 ESS| Rude Selknaes | Jesper | WP Participant |WP 4, WP 6, WP 8 (contributor)| | jesperRude.Selknaes@esss.se | | DMSC Scientist|
+ESS| Lindgren Jensen | Brian | WP Participant |WP 4, WP 6, WP 8 (contributor)| | Brian.LindgrenJensen@esss.se| | DMSC Scientist|
+ESS| Greenwood | Lottie | WP Participant |WP 4, WP 6, WP 8 (contributor)| | Lottie.Greenwood@esss.se| | DMSC Scientist|
 EuXFEL| Fangohr | Hans | PMC Member | **WP4 (lead)**, ALL (contributor) | ![IMG](https://fangohr.github.io/images/squareface2.jpeg) | | | |  | 
 EuXFEL| Brockhauser | Sandor | EB Member | ALL (contributor) | ![IMG](https://scholar.google.com/citations?view_op=view_photo&user=MksszTMAAAAJ&citpid=2) | sandor.brockhauser xfel.eu | +49 40 8998 6776 | Group Leader Control and Analysis Software |  |
 EuXFEL| Fortmann-Grote | Carsten || **WP5 (lead)** | | | | | |
