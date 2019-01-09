@@ -17,6 +17,9 @@ ESS| Murphy | Gareth | WP Participant |WP 3 (contributor)| | gareth.murphy@esss.
 ESS| Rude Selknaes | Jesper | WP Participant |WP 4, WP 6, WP 8 (contributor)| | jesperRude.Selknaes@esss.se | | DMSC Scientist|
 ESS| Lindgren Jensen | Brian | WP Participant |WP 4, WP 6, WP 8 (contributor)| | Brian.LindgrenJensen@esss.se| | DMSC Scientist|
 ESS| Greenwood | Lottie | WP Participant |WP 4, WP 6, WP 8 (contributor)| | Lottie.Greenwood@esss.se| | DMSC Scientist|
+ESS| Galal| Kareem | WP Participant |WP 4, WP 6, WP 8 (contributor)| | kareem.galal@esss.se| | DMSC Scientist|
+ESS| Bertelsen| Mads | WP Participant |WP 5, WP 8 (contributor)| | mads.bertelsen@esss.se| | Post Doc|
+ESS| Armstrong| Margaret | WP Participant |WP 9 (contributor)| | margaret.armstrong@esss.se| | Grant Administrator|
 EuXFEL| Fangohr | Hans | PMC Member | **WP4 (lead)**, ALL (contributor) | ![IMG](https://fangohr.github.io/images/squareface2.jpeg) | | | |  | 
 EuXFEL| Brockhauser | Sandor | EB Member | ALL (contributor) | ![IMG](https://scholar.google.com/citations?view_op=view_photo&user=MksszTMAAAAJ&citpid=2) | sandor.brockhauser xfel.eu | +49 40 8998 6776 | Group Leader Control and Analysis Software |  |
 EuXFEL| Fortmann-Grote | Carsten || **WP5 (lead)** | | | | | |
