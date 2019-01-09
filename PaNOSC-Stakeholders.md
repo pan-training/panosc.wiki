@@ -54,7 +54,7 @@ Summary table with Executive Board and Project Management committee members:
 | Partner | Project Management Committee Member  | Executive Board Member | 
 | ------- | ------------------------------------------- | -------------------------------  |
 | ESRF | Andy Gotz | Rudolf Dimper ✔ |
-| ILL | _Jean-Francois Perrin ?_ | Mark Johnson ✔ |
+| ILL | Jean-Francois Perrin | Mark Johnson ✔ |
 | EuXFEL | Hans Fangohr  |  Thomas Tschentscher ✔ |
 | ELI-DC | Florian Gliksohn | Allen Weeks |
 | ESS | Petra Aulin |  Jonathan Taylor ✔ |
