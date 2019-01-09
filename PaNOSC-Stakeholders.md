@@ -11,7 +11,7 @@ ESRF| Sanchez del Rio| Manuel |  | WP5 (contributor) | | srio@esrf.eu| +33 476 8
 ESRF| de Maria Antolinos| Alejandro |  |  | | demariaa@esrf.fr| | Data Manager| | |
 ESS | Rod | Thomas |    | **WP8 (lead)**, WP5 (contributor) | | thomas.rod@esss.se | +45 2550 3909 | Group Leader Data Reduction, Analysis & Modelling | | |
 ESS | Richter | Tobias |    | **WP3 (lead)** | | tobias.richter@esss.se | +46 72 1792 314 | Group Leader Experiment Control and Data Curation | | |
-ESS| Aulin | Petra |PMC Member |ALL ESS coordinator|![IMG](https://avatars3.githubusercontent.com/u/44697240?s=400&u=2f814e305bca6c8405a156f2714cf70f8a7f71fc&v=4)| petra.aulin@esss.se | +35 25 50 39 04 | Project Coordinator |
+ESS| Aulin | Petra |PMC Member |ALL ESS coordinator|![IMG](https://avatars3.githubusercontent.com/u/44697240?s=400&u=2f814e305bca6c8405a156f2714cf70f8a7f71fc&v=4)| petra.aulin@esss.se | +45 25 50 39 04 | Project Coordinator |
 ESS| Taylor | Jonathan |EB Member |WP 2, WP 7 (contributor)| | jonathan.taylor@esss.se | +46 707 87 81 08 | Head of DMSC |
 ESS| Murphy | Gareth | WP Participant |WP 3 (contributor)| | gareth.murphy@esss.se | | Data Curation Scientist|
 ESS| Rude Selknaes | Jesper | WP Participant |WP 4, WP 6, WP 8 (contributor)| | jesperRude.Selknaes@esss.se | | DMSC Scientist|
