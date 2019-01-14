@@ -5,6 +5,13 @@ The Photon and Neutron Open Science Cloud (PaNOSC) is a cluster of ESFRI Researc
 PaNOSC is financed by the European Union's Horizon 2020 research and innovation programme INFRAEOSC-04 call under grant agreement No 823852.
 
 ## News
+
+### **PaNOSC kick-off meeting 15+16 January @ EPN Campus
+
+![PaNOSC kickoff](https://github.com/panosc-eu/panosc/blob/master/Work%20Packages/WP9%20Outreach%20and%20communication/images/PaNOSC_star.jpg "PaNOSC rising star")
+
+PaNOSC will officially kick off with the first plenary meeting to take place in Grenoble @ the ESRF on the EPN Campus. The [programme](https://indico.esrf.fr/indico/event/19/timetable/#all.detailed) is available online. We look forward to meeting everyone face 2 face at last and working on kick starting the work packages.
+
 ### **PaNOSC present at LaserLab meeting on Data Management and Open Data**
 
 ![PaNOSC kickoff](https://github.com/panosc-eu/panosc/blob/master/Work%20Packages/WP9%20Outreach%20and%20communication/images/IST_512x288.jpg "IST in Lisbon")
