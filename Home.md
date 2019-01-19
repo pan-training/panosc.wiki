@@ -6,11 +6,13 @@ PaNOSC is financed by the European Union's Horizon 2020 research and innovation 
 
 ## News
 
-### **PaNOSC kick-off meeting 15+16 January @ EPN Campus
+### **PaNOSC kick-off meeting a big success**
 
 ![PaNOSC project members](https://github.com/panosc-eu/panosc/blob/master/Work%20Packages/WP9%20Outreach%20and%20communication/images/2019-01-15_PaNOSC%20Kickoff_group_photo.jpg "PaNOSC project members at Kickoff in Grenoble")
 
-More than 70 PaNOSC project members attended the kick off at the ESRF in Grenoble. The [slides](https://indico.esrf.fr/indico/event/19/timetable/#all.detailed) are available online. The meeting was a great success with all work packages  starting to plan and work together. Users attending gave positive feedback on the project and its usefulness for their work. Links were strengthened between PaNOSC and the national RIs and the EOSC via the EOSC-Hub.
+More than 70 PaNOSC project members attended the kick off at the ESRF in Grenoble. The [slides](https://indico.esrf.fr/indico/event/19/timetable/#all.detailed) are available online. The meeting was a great success with all work packages  starting to plan and work together. Users attending gave positive feedback on the project and its usefulness for their work. Links were strengthened between PaNOSC and the national RIs and the EOSC via the EOSC-Hub, Geant and EUDAT (B2Find).
+
+### **PaNOSC kick-off meeting 15+16 January @ EPN Campus
 
 ![PaNOSC kickoff](https://github.com/panosc-eu/panosc/blob/master/Work%20Packages/WP9%20Outreach%20and%20communication/images/PaNOSC_star.jpg "PaNOSC rising star")
 
