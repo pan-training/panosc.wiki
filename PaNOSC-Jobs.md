@@ -44,6 +44,13 @@ https://www.ceric-eric.eu/2018/11/30/job-offer-for-a-software-engineer-scientifi
 
 @ ILL
 -----
+1. **Junior Software Developer**
+
+https://www.ill-recruits.eu/generator.php?id=816
+
+2. **System and Network Administrator**
+
+https://www.ill-recruits.eu/generator.php?id=819
 
 @ ELI
 -----
