@@ -6,6 +6,12 @@ PaNOSC is financed by the European Union's Horizon 2020 research and innovation 
 
 ## News
 
+### **PaNOSC at the ESFRI-EOSC liaison meeting**
+
+![PaNOSC at ESFRI-EOSC](https://github.com/panosc-eu/panosc/blob/master/Work%20Packages/WP9%20Outreach%20and%20communication/images/ESFRI_EOSC_PaNOSC_presentation.jpg "PaNOSC at ESFRI-EOSC")
+
+Rudolf Dimper presenting the PaNOSC project at the ESFRI-EOSC Liaison meeting in London (https://www.esfri.eu/esfri-events/esfri-ris-eosc-liaison-workshop)
+
 ### **PaNOSC kick-off meeting a big success**
 
 ![PaNOSC project members](https://github.com/panosc-eu/panosc/blob/master/Work%20Packages/WP9%20Outreach%20and%20communication/images/2019-01-15_PaNOSC%20Kickoff_group_photo.jpg "PaNOSC project members at Kickoff in Grenoble")
