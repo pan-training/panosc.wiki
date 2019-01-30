@@ -60,5 +60,5 @@ The cluster is composed of photon and neutron research infrastructures that belo
 The PaNOSC proposal was submitted on March 20. 2018 in response to the EU Horizon2020 Call for Proposals [INFRAEOSC-04-2018](https://ec.europa.eu/research/participants/portal/desktop/en/opportunities/h2020/topics/infraeosc-04-2018.html). 
 
 ## Contacts
-For general inquiries about PaNOSC please submit an [issue to this project](https://github.com/panosc-eu/panosc/issues) or send an email to <panosc@esrf.fr>.
+For general inquiries about PaNOSC please submit an [issue to this project](https://github.com/panosc-eu/panosc/issues) or send an email to <contact@panosc.eu>.
 
