@@ -34,11 +34,7 @@ https://www.ceric-eric.eu/2018/11/30/system-administrator-european-open-science-
 
 https://www.ceric-eric.eu/2018/11/30/software-engineer-databases-and-web-development/
 
-4. **Software Engineer – Beamline Control Systems**
-
-https://www.ceric-eric.eu/2018/11/30/software-engineer-beamline-control-systems/
-
-5. **Software Engineer – Scientific Computing**
+4. **Software Engineer – Scientific Computing**
 
 https://www.ceric-eric.eu/2018/11/30/job-offer-for-a-software-engineer-scientific-computing/
 
@@ -77,6 +73,7 @@ the following posts dedicated to working fulltime or for a significant part of t
 
 @ CERIC-ERIC
 ------------
+1. **Software Engineer – Beamline Control Systems** 
 
 @ ESS
 -----
