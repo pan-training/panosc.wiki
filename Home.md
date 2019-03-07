@@ -6,9 +6,8 @@ PaNOSC is financed by the European Union's Horizon 2020 research and innovation 
 
 ## News
 
-{::nomarkdown}
-<iframe src="https://calendar.google.com/calendar/embed?src=46e63bjo8vdg6lujlh37mbudg8%40group.calendar.google.com&ctz=Europe%2FParis" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>
-{:/}
+### **PaNOSC at the ESFRI-EOSC liaison meeting**
+PaNOSC now has a PaNOSC calendar [PaNOSC Calendar](https://calendar.google.com/calendar/embed?src=46e63bjo8vdg6lujlh37mbudg8%40group.calendar.google.com&ctz=Europe%2FParis) for all PaNOSC and related events. Please add events to the calendar if you think they are related to PaNSOC.
 
 ### **PaNOSC at the ESFRI-EOSC liaison meeting**
 
