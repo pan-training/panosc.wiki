@@ -6,6 +6,10 @@
 | URL | -- | https://scicat.esss.se | ---  | --- | --- |  --- |
 | File formats | -- | NeXus| ---  | --- | --- |  --- |
 | Login | -- | --- | ---  | --- | --- |  --- |
+| Database | -- | MongoDB | ---  | --- | --- |  --- |
+| Language | -- | Javascript | ---  | --- | --- |  --- |
+| Main technologies | -- | Angular | ---  | --- | --- |  --- |
+| Number of public datasets | -- | 181 | ---  | --- | --- |  --- |
 
 
 
