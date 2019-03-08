@@ -9,7 +9,7 @@
 | Database | -- | MongoDB | ---  | --- | --- |  --- |
 | Language | -- | Javascript | ---  | --- | --- |  --- |
 | Main technologies | -- | Angular | ---  | --- | --- |  --- |
-| Number of public datasets | -- | 181 | ---  | --- | --- |  --- |
+| Number of public datasets/files | -- | 181/250,000 | ---  | --- | --- |  --- |
 
 
 
