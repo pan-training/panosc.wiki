@@ -4,8 +4,8 @@
 | ------- | -- | --- | ---  | --- | --- |  --- |
 | Catalogue | TBD | SciCat | TBD | ICAT | TBD | MyDB |
 | URL | -- | https://scicat.esss.se | ---  | --- | --- |  --- |
+| Login required | -- | Yes | ---  | --- | --- |  --- |
 | File formats | -- | NeXus| ---  | --- | --- |  --- |
-| Login | -- | --- | ---  | --- | --- |  --- |
 | Database | -- | MongoDB | ---  | --- | --- |  --- |
 | Language | -- | Javascript | ---  | --- | --- |  --- |
 | Main technologies | -- | Angular | ---  | --- | --- |  --- |
