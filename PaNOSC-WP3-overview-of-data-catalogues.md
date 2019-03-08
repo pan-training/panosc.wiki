@@ -1,9 +1,4 @@
-ESS 
 
-SciCat
-
-
-ELI
 
 | Partner | CERIC |  ESS | ELI  | ESRF | ILL | XFEL |
 | ------- | -- | --- | ---  | --- | --- |  --- |
