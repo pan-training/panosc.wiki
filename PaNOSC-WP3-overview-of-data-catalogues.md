@@ -10,6 +10,8 @@
 | Language | -- | Javascript | ---  | --- | --- |  --- |
 | Main technologies | -- | Angular | ---  | --- | --- |  --- |
 | Number of public datasets/files | -- | 181/250,000 | ---  | --- | --- |  --- |
+| Using OAI-PMH | -- | Not yet installed | ---  | --- | --- |  --- |
+| Minting DOIs | -- | Yes | ---  | --- | --- |  --- |
 
 
 
