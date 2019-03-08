@@ -12,6 +12,8 @@
 | Number of public datasets/files | -- | 181/250,000 | ---  | --- | --- |  --- |
 | Using OAI-PMH | -- | Not yet installed | ---  | --- | --- |  --- |
 | Minting DOIs | -- | Yes | ---  | --- | --- |  --- |
+| Data/embargo policy | -- | Embargoed for 3 years | ---  | --- | --- |  --- |
+| Number of instruments connected to data catalogue | -- | None | ---  | --- | --- |  --- |
 
 
 
