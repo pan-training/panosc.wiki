@@ -24,8 +24,7 @@ https://esrf.gestmax.eu/1309/1/software-engineer-for-web-data-analysis/en_US
 
 1. **Computational Scientist – Simulations and Virtual Labs**
 
-https://www.ceric-eric.eu/2018/11/30/computational-scientist-simulations-and-virtual-labs/
-
+https://www.ceric-eric.eu/2019/04/02/computational-scientist-simulations-and-virtual-labs-2/
 
 @ ILL
 -----
