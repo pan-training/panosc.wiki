@@ -26,17 +26,6 @@ https://esrf.gestmax.eu/1309/1/software-engineer-for-web-data-analysis/en_US
 
 https://www.ceric-eric.eu/2018/11/30/computational-scientist-simulations-and-virtual-labs/
 
-2. **System Administrator – European Open Science Cloud**
-
-https://www.ceric-eric.eu/2018/11/30/system-administrator-european-open-science-cloud/
-
-3. **Software Engineer – Databases and Web development**
-
-https://www.ceric-eric.eu/2018/11/30/software-engineer-databases-and-web-development/
-
-4. **Software Engineer – Scientific Computing**
-
-https://www.ceric-eric.eu/2018/11/30/job-offer-for-a-software-engineer-scientific-computing/
 
 @ ILL
 -----
@@ -74,6 +63,9 @@ the following posts dedicated to working fulltime or for a significant part of t
 @ CERIC-ERIC
 ------------
 1. **Software Engineer – Beamline Control Systems** 
+2. **System Administrator – European Open Science Cloud**
+3. **Software Engineer – Databases and Web development**
+4. **Software Engineer – Scientific Computing**
 
 @ ESS
 -----
