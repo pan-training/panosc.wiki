@@ -23,12 +23,14 @@ ESS| Armstrong| Margaret | WP Participant |WP 9 (contributor)| | margaret.armstr
 EuXFEL| Fangohr | Hans | PMC Member | **WP4 (lead)**, ALL (contributor) | ![IMG](https://fangohr.github.io/images/squareface2.jpeg) | | | |  | 
 EuXFEL| Brockhauser | Sandor | EB Member | ALL (contributor) | ![IMG](https://scholar.google.com/citations?view_op=view_photo&user=MksszTMAAAAJ&citpid=2) | sandor.brockhauser xfel.eu | +49 40 8998 6776 | Group Leader Control and Analysis Software |  |
 EuXFEL| Fortmann-Grote | Carsten || **WP5 (lead)** | | | | | |
-CERIC-ERIC| Kolar| Jana | EB Member | | | jana.kolar@ceric-eric.eu | +39 040 375 8254 | Executive Director CERIC-ERIC | | |
-CERIC-ERIC| De Giacomo| Ornela| | | | ornela.degiacomo@ceric-eric.eu | +39 040 375 8534 | Deputy Executive Director Of CERIC-ERIC | | |
-CERIC-ERIC| Pugliese| Roberto| | **WP7 (lead)** | |roberto.pugliese@elettra.eu | +39 040 375 8028 | Deputy General Coordinator and Coordinator of IT at Elettra Sincrotrone Trieste | | | 
-CERIC-ERIC| Roccella| Dario| PMC Member | | | dario.roccella@ceric-eric.eu | +39 040 375 8413 | Project Officer | | | 
+CERIC-ERIC| Kolar| Jana | EB Member | ALL (contributor) | | jana.kolar@ceric-eric.eu | +39 040 375 8254 | Executive Director CERIC-ERIC | | |
+CERIC-ERIC| De Giacomo| Ornela| | WP7 contributor | | ornela.degiacomo@ceric-eric.eu | +39 040 375 8534 | Deputy Executive Director Of CERIC-ERIC | | |
+CERIC-ERIC| Pugliese| Roberto| | **WP7 (lead)** WP2, WP3, WP4, WP6 contributor | |roberto.pugliese@elettra.eu | +39 040 375 8028 | Deputy General Coordinator and Coordinator of IT at Elettra Sincrotrone Trieste | | | 
+CERIC-ERIC| Roccella| Dario| PMC Member | WP2, WP7 contributor | | dario.roccella@ceric-eric.eu | +39 040 375 8413 | Project Officer | | | 
 CERIC-ERIC| Carboni| Nicoletta| | **WP9 (lead)**  | | nicoletta.carboni@ceric-eric.eu | +39 040 375 8953 | Senior Communication Officer | | |
-CERIC-ERIC| Olivo| Alessandro| | WP3 contributor | | alessandro.olivo@ceric-eric.eu | +39 040 375 8515 | Software Engineer | | |
+CERIC-ERIC| Olivo| Alessandro| | WP3, WP4, WP6, WP2 contributor | | alessandro.olivo@ceric-eric.eu | +39 040 375 8515 | Software Engineer | | |
+CERIC-ERIC| Carlos| Reis| | WP4, WP3, WP6 contributor | | carlos.reis@ceric-eric.eu | +39 040 375 8787 | Software Engineer | | |
+CERIC-ERIC| Emiliano| Coghetto| | WP3, WP4, WP6 contributor | | emiliano.coghetto@ceric-eric.eu | +39 040 375 8747 | Software Engineer | | |
 ILL| Perrin| Jean-François| | **WP6 (lead)**, ALL (contributor) | | perrin@ill.eu | | Head of IT Services | | |
 ILL| Hall| Jamie| | WP2, WP3, WP4, WP6 contributor | | hall@ill.eu | | Senior developer | | |
 ELI-DC| Gliksohn| Florian| PMC Member| | | florian.gliksohn@eli-laser.eu | +420 774 929 347 | Associate Director | | |
