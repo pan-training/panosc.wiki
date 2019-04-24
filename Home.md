@@ -1,4 +1,4 @@
-![PaNOSC logo](https://github.com/panosc-eu/panosc/blob/master/Work%20Packages/WP9%20Outreach%20and%20communication/images/logos/panosc_logo_512x175.png "The PaNOSC logo")
+![PaNOSC logo](https://github.com/panosc-eu/panosc/blob/master/Logos%20and%20Templates/Logos/PaNOSC/PaNOSClogo_web_RGB_1024px.jpg "The PaNOSC logo")
 
 The Photon and Neutron Open Science Cloud (PaNOSC) is a cluster of ESFRI Research Institutes which proposes to align the efforts of the existing and new photon and neutron sources to make FAIR data a reality and link up to the European Open Science Cloud. 
 
