@@ -22,10 +22,6 @@ https://esrf.gestmax.eu/1309/1/software-engineer-for-web-data-analysis/en_US
 @ CERIC-ERIC
 ------------
 
-1. **Computational Scientist – Simulations and Virtual Labs**
-
-https://www.ceric-eric.eu/2019/04/02/computational-scientist-simulations-and-virtual-labs-2/
-
 @ ILL
 -----
 1. **Junior Software Developer**
@@ -65,6 +61,7 @@ the following posts dedicated to working fulltime or for a significant part of t
 2. **System Administrator – European Open Science Cloud**
 3. **Software Engineer – Databases and Web development**
 4. **Software Engineer – Scientific Computing**
+5. **Computational Scientist – Simulations and Virtual Labs**
 
 @ ESS
 -----
