@@ -75,7 +75,7 @@ Summary table with WP leaders:
 | WP2 - Data Policy and Stewardship | Andy Gotz | ESRF |
 | WP3 - Data Catalog Services | Tobias Richter | ESS |
 | WP4 - Data Analysis Services | Hans Fangohr | XFEL.eu |
-| WP5 - VIrtual Neutron and x-raY Laboratory (VINYL) | Carsten Fortmann-Grote | XFEL.eu |
+| WP5 - VIrtual Neutron and x-raY Laboratory (VINYL) | Juncheng E | XFEL.eu |
 | WP6 - EOSC Integration | Jean-François Perrin | ILL |
 | WP7 - Sustainability | Roberto Pugliese | CERIC-ERIC |
 | WP8 - Staff and User Training | Thomas Rod | ESS |
