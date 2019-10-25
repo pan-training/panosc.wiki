@@ -40,6 +40,7 @@ ELI-DC| Weeks| Allen| EB Member| | | allen.weeks@eli-laser.eu | +36 30 781 3081â
 EGI| Ferrari| Tiziana| EB Member| | | Tiziana.Ferrari@egi.eu| +31 6 3037 2691 | Technical Director | Communications: sara.coelho@egi.eu; Admin: celine.bitoune@egi.eu (MAIN), alena@cesnet.cz, beatrix.bugla@desy.de, brian.matthews@stfc.ac.uk, ian.collier@stfc.ac.uk, layla.mirmalek@stfc.ac.uk, projekty@cesnet.cz, sara.hall@stfc.ac.uk, ute.krell@desy.de | 
 EGI| Scardaci| Diego| WP Participant| WP6| | diego.scardaci@egi.eu| | User Support Team | | 
 EGI| La Rocca| Giuseppe| WP Participant| WP6| | giuseppe.larocca@egi.eu| | User Support Team | | 
+EGI| Celine | Bitoune | NA | NA | celine.bitoune@egi.eu | | GI.eu Finance and Admin office | |
 DESY| Guelzow| Volker| WP Participant| WP6 | | volker.guelzow@desy.de| | |
 DESY| Fuhrmann| Patrick| WP Participant| WP6 | | patrick.fuhrmann@desy.de| +49 40 8998 4474| Head of IT Project Office| |
 DESY| Schuh| Michael| WP Participant| WP6 | | michael.schuh@desy.de|+49 40 8998 2316 | System Analyst| |
