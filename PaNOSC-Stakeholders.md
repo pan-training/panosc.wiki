@@ -70,14 +70,14 @@ Please note ✔ means that they have receive a formal nomination from top manage
 
 Summary table with WP leaders:
 
-| Work Package | Leader | Partner |
-| ------------ | ------ | ------- |
-| WP1 - Management | Jordi Bodera | ESRF |
-| WP2 - Data Policy and Stewardship | Andy Gotz | ESRF |
-| WP3 - Data Catalog Services | Tobias Richter | ESS |
-| WP4 - Data Analysis Services | Hans Fangohr | XFEL.eu |
-| WP5 - VIrtual Neutron and x-raY Laboratory (VINYL) | Juncheng E | XFEL.eu |
-| WP6 - EOSC Integration | Jean-François Perrin | ILL |
-| WP7 - Sustainability | Roberto Pugliese | CERIC-ERIC |
-| WP8 - Staff and User Training | Thomas Rod | ESS |
-| WP9 - Outreach/Communication and Dissemination/Impact | Nicoletta Carboni | CERIC-ERIC |
+| Work Package | Leader | Partner | ExPaNDS equivalent | ExPaNDS WP Leader | WP Leader email |
+| ------------ | ------ | ------- | ------------------ | ----------------- | --------------- |
+| WP1 - Management | Jordi Bodera | ESRF | WP 1: Management and sustainability | Sophie Servan | sophie.servan@desy.de |
+| WP2 - Data Policy and Stewardship | Andy Gotz | ESRF | WP 2: Enabling FAIR data | Brian Matthews | brian.matthews@stfc.ac.uk |
+| WP3 - Data Catalog Services | Tobias Richter | ESS | WP 3: EOSC data catalogue services | Alun Ashton | alun.ashton@psi.ch |
+| WP4 - Data Analysis Services | Hans Fangohr | XFEL.eu | WP 4: EOSC data analysis services | Anton Barty | anton.barty@desy.de |
+| WP5 - VIrtual Neutron and x-raY Laboratory (VINYL) | Juncheng E | XFEL.eu | N/A | N/A | N/A |
+| WP6 - EOSC Integration | Jean-François Perrin | ILL | WP 4: EOSC data analysis services | Anton Barty | anton.barty@desy.de |
+| WP7 - Sustainability | Roberto Pugliese | CERIC-ERIC | WP 1: Management and sustainability | Sophie Servan | sophie.servan@desy.de |
+| WP8 - Staff and User Training | Thomas Rod | ESS | WP 5: Training activities through EOSC platforms | Nazaré Guimard | nazare.guimard@synchrotron-soleil.fr | 
+| WP9 - Outreach/Communication and Dissemination/Impact | Nicoletta Carboni | CERIC-ERIC | WP 6: Outreach, dissemination and communication | Isabelle Boscaro-Clarke | isabelle.boscaro-clarke@diamond.ac.uk |
