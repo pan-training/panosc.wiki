@@ -29,7 +29,6 @@ CERIC-ERIC| Pugliese| Roberto| | **WP7 (lead)** WP2, WP3, WP4, WP6 contributor |
 CERIC-ERIC| Roccella| Dario| PMC Member | WP2, WP7 contributor | | dario.roccella@ceric-eric.eu | +39 040 375 8413 | Project Officer | | | 
 CERIC-ERIC| Carboni| Nicoletta| | **WP9 (lead)**  | | nicoletta.carboni@ceric-eric.eu | +39 040 375 8953 | Senior Communication Officer | | |
 CERIC-ERIC| Olivo| Alessandro| | WP3, WP4, WP6, WP2 contributor | | alessandro.olivo@ceric-eric.eu | +39 040 375 8515 | Software Engineer | | |
-CERIC-ERIC| Reis| Carlos | | WP4, WP3, WP6 contributor | | carlos.reis@ceric-eric.eu | +39 040 375 8787 | Software Engineer | | |
 CERIC-ERIC| Coghetto | Emiliano| | WP3, WP4, WP6 contributor | | emiliano.coghetto@ceric-eric.eu | +39 040 375 8747 | Software Engineer | | |
 CERIC-ERIC| De Simone| Marco | | WP3, WP4, WP6, WP8 contributor | | marco.desimone@ceric-eric.eu | +39 040 375 8606 | System Administrator | | |
 CERIC-ERIC| Hafner | Aljoša | | WP5, WP9 contributor | | aljosa.hafner@ceric-eric.eu;  | +39 040 375 8666 | Computational Scientist | | |
