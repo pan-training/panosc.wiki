@@ -2,7 +2,7 @@ This list contains all PaNOSC stakeholders and their contact details.
 
 Please note:  **PMC** means _Project Management Committee_ and **EB** means _Executive Board_
 
-Employer | Surname | Name | PaNOSC Role | WP | Picture | Email | Telephone | Job Title | Comments
+Employer | Surname | Name | PaNOSC Role | WP | Picture | Email | Telephone | Job Title | ORCid
 ---|---|---|---|---|---|---|---|---|---|
 ESRF| Bodera Sempere | Jordi | Project Manager| **WP1 (lead)** | ![IMG](https://raw.githubusercontent.com/panosc-eu/panosc/master/Work%20Packages/WP1%20Management/Stakeholders/Pictures/JBS.PNG) | jordi.bodera@esrf.fr | +33 476 88 23 08 | Project Coordinator |   |
 ESRF| Götz| Andy| Project Coordinator | **WP2 (lead)**, ALL (contributor) | ![IMG](https://raw.githubusercontent.com/panosc-eu/panosc/master/Work%20Packages/WP1%20Management/Stakeholders/Pictures/AndyGotz.jpg) | andy.gotz@esrf.fr | +33 476 88 21 31 | Software Group Head |  | 
@@ -36,7 +36,7 @@ ILL| Perrin| Jean-François| | **WP6 (lead)**, ALL (contributor) | | perrin@ill.
 ILL| Hall| Jamie| | WP2, WP3, WP4, WP6 contributor | | hall@ill.eu | | Senior developer | | |
 ELI-DC| Gliksohn| Florian| PMC Member| | | florian.gliksohn@eli-laser.eu | +420 774 929 347 | Associate Director | | |
 ELI-DC| Weeks| Allen| EB Member| | | allen.weeks@eli-laser.eu | +36 30 781 3081‬ | Director General | | |
-EGI| Ferrari| Tiziana| EB Member| | | Tiziana.Ferrari@egi.eu| +31 6 3037 2691 | Technical Director | Communications: sara.coelho@egi.eu; Admin: celine.bitoune@egi.eu (MAIN), alena@cesnet.cz, beatrix.bugla@desy.de, brian.matthews@stfc.ac.uk, ian.collier@stfc.ac.uk, layla.mirmalek@stfc.ac.uk, projekty@cesnet.cz, sara.hall@stfc.ac.uk, ute.krell@desy.de | 
+EGI| Ferrari| Tiziana| EB Member| | | Tiziana.Ferrari@egi.eu  Communications: sara.coelho@egi.eu; Admin: celine.bitoune@egi.eu (MAIN), alena@cesnet.cz, beatrix.bugla@desy.de, brian.matthews@stfc.ac.uk, ian.collier@stfc.ac.uk, layla.mirmalek@stfc.ac.uk, projekty@cesnet.cz, sara.hall@stfc.ac.uk, ute.krell@desy.de | +31 6 3037 2691 | Technical Director |  | 
 EGI| Catalin | Condurache| WP Participant| WP6| | catalin.condurache@egi.eu| | Operations Team | | 
 EGI| La Rocca| Giuseppe| WP Participant| WP6| | giuseppe.larocca@egi.eu| | User Support Team | | 
 EGI| Celine | Bitoune | NA | NA | celine.bitoune@egi.eu | | GI.eu Finance and Admin office | |
