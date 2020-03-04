@@ -34,7 +34,7 @@ CERIC-ERIC| De Simone| Marco | | WP3, WP4, WP6, WP8 contributor | | marco.desimo
 CERIC-ERIC| Hafner | Aljoša | | WP5, WP9 contributor | | aljosa.hafner@ceric-eric.eu;  | +39 040 375 8666 | Computational Scientist | | |
 ILL| Perrin| Jean-François| | **WP6 (lead)**, ALL (contributor) | | perrin@ill.eu | | Head of IT Services | | |
 ILL| Hall| Jamie| | WP2, WP3, WP4, WP6 contributor | | hall@ill.eu | | Senior developer | | |
-ELI-DC| Gliksohn| Florian| PMC Member| | | florian.gliksohn@eli-laser.eu | +420 774 929 347 | Associate Director | |[https://orcid.org/0000-0002-0500-7215](https://orcid.org/0000-0002-0500-7215) |
+ELI-DC| Gliksohn| Florian| PMC Member| | | florian.gliksohn@eli-laser.eu | +420 774 929 347 | Associate Director | |0000-0002-0500-7215|
 ELI-DC| Weeks| Allen| EB Member| | | allen.weeks@eli-laser.eu | +36 30 781 3081‬ | Director General | | |
 EGI| Ferrari| Tiziana| EB Member| | | Tiziana.Ferrari@egi.eu  Communications: sara.coelho@egi.eu; Admin: celine.bitoune@egi.eu (MAIN), alena@cesnet.cz, beatrix.bugla@desy.de, brian.matthews@stfc.ac.uk, ian.collier@stfc.ac.uk, layla.mirmalek@stfc.ac.uk, projekty@cesnet.cz, sara.hall@stfc.ac.uk, ute.krell@desy.de | +31 6 3037 2691 | Technical Director |  | 
 EGI| Catalin | Condurache| WP Participant| WP6| | catalin.condurache@egi.eu| | Operations Team | | 
