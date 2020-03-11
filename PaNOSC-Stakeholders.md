@@ -6,11 +6,11 @@ Employer | Surname | Name | PaNOSC Role | WP | Picture | Email | Telephone | Job
 ---|---|---|---|---|---|---|---|---|---|
 ESRF| Bodera Sempere | Jordi | Project Manager| **WP1 (lead)** | ![IMG](https://raw.githubusercontent.com/panosc-eu/panosc/master/Work%20Packages/WP1%20Management/Stakeholders/Pictures/JBS.PNG) | jordi.bodera@esrf.fr | +33 476 88 23 08 | Project Coordinator |   |
 ESRF| Götz| Andy| Project Coordinator | **WP2 (lead)**, ALL (contributor) | ![IMG](https://raw.githubusercontent.com/panosc-eu/panosc/master/Work%20Packages/WP1%20Management/Stakeholders/Pictures/AndyGotz.jpg) | andy.gotz@esrf.fr | +33 476 88 21 31 | Software Group Head |  | 
-ESRF| Dimper| Rudolf | EB Member | ALL (contributor) | | dimper@esrf.fr| +33 476 88 20 55| Head of TI Division| | |
-ESRF| Sanchez del Rio| Manuel |  | WP5 (contributor) | | srio@esrf.eu| +33 476 88 25 13| Engineer| | |
-ESRF| de Maria Antolinos| Alejandro |  |  | | demariaa@esrf.fr| | Data Manager| | |
-ESS | Rod | Thomas |    | **WP8 (lead)**, WP5 (contributor) | | thomas.rod@esss.se | +45 2550 3909 | Group Leader Data Reduction, Analysis & Modelling | | |
-ESS | Richter | Tobias |    | **WP3 (lead)** | | tobias.richter@esss.se | +46 72 1792 314 | Group Leader Experiment Control and Data Curation | | |
+ESRF| Dimper| Rudolf | EB Member | ALL (contributor) | | dimper@esrf.fr| +33 476 88 20 55| Head of TI Division|  |
+ESRF| Sanchez del Rio| Manuel |  | WP5 (contributor) | | srio@esrf.eu| +33 476 88 25 13| Engineer|  |
+ESRF| de Maria Antolinos| Alejandro |  |  | | demariaa@esrf.fr| | Data Manager|  |
+ESS | Rod | Thomas |    | **WP8 (lead)**, WP5 (contributor) | | thomas.rod@esss.se | +45 2550 3909 | Group Leader Data Reduction, Analysis & Modelling |  |
+ESS | Richter | Tobias |    | **WP3 (lead)** | | tobias.richter@esss.se | +46 72 1792 314 | Group Leader Experiment Control and Data Curation |  |
 ESS| Aulin | Petra |PMC Member |ALL ESS coordinator|![IMG](https://avatars3.githubusercontent.com/u/44697240?s=400&u=2f814e305bca6c8405a156f2714cf70f8a7f71fc&v=4)| petra.aulin@esss.se | +45 25 50 39 04 | Project Coordinator |
 ESS| Taylor | Jonathan |EB Member |WP 2, WP 7 (contributor)| | jonathan.taylor@esss.se | +46 707 87 81 08 | Head of DMSC |
 ESS| Murphy | Gareth | WP Participant |WP 3 (contributor)| | gareth.murphy@esss.se | | Data Curation Scientist|
@@ -23,19 +23,19 @@ ESS| Armstrong| Margaret | WP Participant |WP 9 (contributor)| | margaret.armstr
 EuXFEL| Fangohr | Hans | PMC Member | **WP4 (lead)**, ALL (contributor) | ![IMG](https://fangohr.github.io/images/squareface2.jpeg) | | | |  | 
 EuXFEL| Brockhauser | Sandor | EB Member | ALL (contributor) | ![IMG](https://scholar.google.com/citations?view_op=view_photo&user=MksszTMAAAAJ&citpid=2) | sandor.brockhauser xfel.eu | +49 40 8998 6776 | Group Leader Control and Analysis Software |  |
 EuXFEL| Fortmann-Grote | Carsten || **WP5 (lead)** | | | | | |
-CERIC-ERIC| Kolar| Jana | EB Member | ALL (contributor) | | jana.kolar@ceric-eric.eu | +39 040 375 8254 | Executive Director CERIC-ERIC | | |
-CERIC-ERIC| De Giacomo| Ornela| | WP7 contributor | | ornela.degiacomo@ceric-eric.eu | +39 040 375 8534 | Deputy Executive Director Of CERIC-ERIC | | |
-CERIC-ERIC| Pugliese| Roberto| | **WP7 (lead)** WP2, WP3, WP4, WP6 contributor | |roberto.pugliese@elettra.eu | +39 040 375 8028 | Deputy General Coordinator and Coordinator of IT at Elettra Sincrotrone Trieste | | | 
-CERIC-ERIC| Roccella| Dario| PMC Member | WP2, WP7 contributor | | dario.roccella@ceric-eric.eu | +39 040 375 8413 | Project Officer | | | 
-CERIC-ERIC| Carboni| Nicoletta| | **WP9 (lead)**  | | nicoletta.carboni@ceric-eric.eu | +39 040 375 8953 | Senior Communication Officer | | |
-CERIC-ERIC| Olivo| Alessandro| | WP3, WP4, WP6, WP2 contributor | | alessandro.olivo@ceric-eric.eu | +39 040 375 8515 | Software Engineer | | |
-CERIC-ERIC| Coghetto | Emiliano| | WP3, WP4, WP6 contributor | | emiliano.coghetto@ceric-eric.eu | +39 040 375 8747 | Software Engineer | | |
-CERIC-ERIC| De Simone| Marco | | WP3, WP4, WP6, WP8 contributor | | marco.desimone@ceric-eric.eu | +39 040 375 8606 | System Administrator | | |
-CERIC-ERIC| Hafner | Aljoša | | WP5, WP9 contributor | | aljosa.hafner@ceric-eric.eu;  | +39 040 375 8666 | Computational Scientist | | |
-ILL| Perrin| Jean-François| | **WP6 (lead)**, ALL (contributor) | | perrin@ill.eu | | Head of IT Services | | |
-ILL| Hall| Jamie| | WP2, WP3, WP4, WP6 contributor | | hall@ill.eu | | Senior developer | | |
-ELI-DC| Gliksohn| Florian| PMC Member| | | florian.gliksohn@eli-laser.eu | +420 774 929 347 | Associate Director | |0000-0002-0500-7215|
-ELI-DC| Weeks| Allen| EB Member| | | allen.weeks@eli-laser.eu | +36 30 781 3081‬ | Director General | | |
+CERIC-ERIC| Kolar| Jana | EB Member | ALL (contributor) | | jana.kolar@ceric-eric.eu | +39 040 375 8254 | Executive Director CERIC-ERIC |  |
+CERIC-ERIC| De Giacomo| Ornela| | WP7 contributor | | ornela.degiacomo@ceric-eric.eu | +39 040 375 8534 | Deputy Executive Director Of CERIC-ERIC |  |
+CERIC-ERIC| Pugliese| Roberto| | **WP7 (lead)** WP2, WP3, WP4, WP6 contributor | |roberto.pugliese@elettra.eu | +39 040 375 8028 | Deputy General Coordinator and Coordinator of IT at Elettra Sincrotrone Trieste |  | 
+CERIC-ERIC| Roccella| Dario| PMC Member | WP2, WP7 contributor | | dario.roccella@ceric-eric.eu | +39 040 375 8413 | Project Officer |  | 
+CERIC-ERIC| Carboni| Nicoletta| | **WP9 (lead)**  | | nicoletta.carboni@ceric-eric.eu | +39 040 375 8953 | Senior Communication Officer |  |
+CERIC-ERIC| Olivo| Alessandro| | WP3, WP4, WP6, WP2 contributor | | alessandro.olivo@ceric-eric.eu | +39 040 375 8515 | Software Engineer |  |
+CERIC-ERIC| Coghetto | Emiliano| | WP3, WP4, WP6 contributor | | emiliano.coghetto@ceric-eric.eu | +39 040 375 8747 | Software Engineer |  |
+CERIC-ERIC| De Simone| Marco | | WP3, WP4, WP6, WP8 contributor | | marco.desimone@ceric-eric.eu | +39 040 375 8606 | System Administrator |  |
+CERIC-ERIC| Hafner | Aljoša | | WP5, WP9 contributor | | aljosa.hafner@ceric-eric.eu;  | +39 040 375 8666 | Computational Scientist |  |
+ILL| Perrin| Jean-François| | **WP6 (lead)**, ALL (contributor) | | perrin@ill.eu | | Head of IT Services |  |
+ILL| Hall| Jamie| | WP2, WP3, WP4, WP6 contributor | | hall@ill.eu | | Senior developer |  |
+ELI-DC| Gliksohn| Florian| PMC Member| | | florian.gliksohn@eli-laser.eu | +420 774 929 347 | Associate Director | 0000-0002-0500-7215 |  |
+ELI-DC| Weeks| Allen| EB Member| | | allen.weeks@eli-laser.eu | +36 30 781 3081‬ | Director General |  |
 EGI| Ferrari| Tiziana| EB Member| | | Tiziana.Ferrari@egi.eu  Communications: sara.coelho@egi.eu; Admin: celine.bitoune@egi.eu (MAIN), alena@cesnet.cz, beatrix.bugla@desy.de, brian.matthews@stfc.ac.uk, ian.collier@stfc.ac.uk, layla.mirmalek@stfc.ac.uk, projekty@cesnet.cz, sara.hall@stfc.ac.uk, ute.krell@desy.de | +31 6 3037 2691 | Technical Director |  | 
 EGI| Catalin | Condurache| WP Participant| WP6| | catalin.condurache@egi.eu| | Operations Team | | 
 EGI| La Rocca| Giuseppe| WP Participant| WP6| | giuseppe.larocca@egi.eu| | User Support Team | | 
@@ -44,9 +44,9 @@ DESY| Guelzow| Volker| WP Participant| WP6 | | volker.guelzow@desy.de| | |
 DESY| Fuhrmann| Patrick| WP Participant| WP6 | | patrick.fuhrmann@desy.de| +49 40 8998 4474| Head of IT Project Office| |
 DESY| Schuh| Michael| WP Participant| WP6 | | michael.schuh@desy.de|+49 40 8998 2316 | System Analyst| |
 DESY| Kemp | Yves | WP Participant| WP6 | | yves.kemp@desy.de| +49 40 8998 2318| Head of Systems| |
-CESNET| Ruda| Mirek| WP Participant| WP6| | ruda@ics.muni.cz| | |
-STFC| Collier| Ian| WP Participant| WP6| | ian.collier@stfc.ac.uk| | |
-STFC| Matthews| Brian| WP Participant| WP6| | brian.matthews@stfc.ac.uk| | |
+CESNET| Ruda| Mirek| WP Participant| WP6| | ruda@ics.muni.cz|  |
+STFC| Collier| Ian| WP Participant| WP6| | ian.collier@stfc.ac.uk|  |
+STFC| Matthews| Brian| WP Participant| WP6| | brian.matthews@stfc.ac.uk|  |
 ELI-ALPS| Gaizer| Tamás| | ALL (contributor) | | tamas.gaizer@eli-alps.hu| +36 30 750 2030| Head of General IT Department| | 
 ELI-ALPS| Schrettner| Lajos | | ALL (contributor) | | lajos.schrettner@eli-alps.hu| +36 70 374 8487| Software Engineering Group Leader| | 
 
