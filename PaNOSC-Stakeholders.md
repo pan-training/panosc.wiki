@@ -32,6 +32,7 @@ CERIC-ERIC| Olivo| Alessandro| | WP3, WP4, WP6, WP2 contributor | | alessandro.o
 CERIC-ERIC| Coghetto | Emiliano| | WP3, WP4, WP6 contributor | | emiliano.coghetto@ceric-eric.eu | +39 040 375 8747 | Software Engineer |  |
 CERIC-ERIC| De Simone| Marco | | WP3, WP4, WP6, WP8 contributor | | marco.desimone@ceric-eric.eu | +39 040 375 8606 | System Administrator |  |
 CERIC-ERIC| Hafner | Aljoša | | WP5, WP9 contributor | | aljosa.hafner@ceric-eric.eu;  | +39 040 375 8666 | Computational Scientist |  |
+CERIC-ERIC| Lorenzon | Andrea | | WP3, WP4, WP5, WP9 contributor | | andrea.lorenzon@ceric-eric.eu;  |  | Computational Scientist |  |
 ILL| Perrin| Jean-François| | **WP6 (lead)**, ALL (contributor) | | perrin@ill.eu | | Head of IT Services |  |
 ILL| Hall| Jamie| | WP2, WP3, WP4, WP6 contributor | | hall@ill.eu | | Senior developer |  |
 ELI-DC| Gliksohn| Florian| PMC Member| | | florian.gliksohn@eli-laser.eu | +420 774 929 347 | Associate Director | 0000-0002-0500-7215 |  |
