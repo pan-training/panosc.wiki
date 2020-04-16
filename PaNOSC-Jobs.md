@@ -22,7 +22,9 @@ https://esrf.gestmax.eu/1309/1/software-engineer-for-web-data-analysis/en_US
 @ CERIC-ERIC
 ------------
 
+1. **Software Engineer – Databases and Web development**
 
+https://www.ceric-eric.eu/2020/04/15/software-engineer-databases-and-web-development-2/
 
 @ ILL
 -----
@@ -61,9 +63,8 @@ the following posts dedicated to working fulltime or for a significant part of t
 ------------
 1. **Software Engineer – Beamline Control Systems** 
 2. **System Administrator – European Open Science Cloud**
-3. **Software Engineer – Databases and Web development**
-4. **Computational Scientist – Simulations and Virtual Labs**
-5. **Software Engineer – Scientific Computing**
+3. **Computational Scientist – Simulations and Virtual Labs**
+4. **Software Engineer – Scientific Computing**
 
 @ ESS
 -----
