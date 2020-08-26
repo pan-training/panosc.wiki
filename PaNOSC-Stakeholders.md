@@ -28,6 +28,7 @@ CERIC-ERIC| De Giacomo| Ornela| | WP7 contributor | | ornela.degiacomo@ceric-eri
 CERIC-ERIC| Pugliese| Roberto| | **WP7 (lead)** WP2, WP3, WP4, WP6 contributor | |roberto.pugliese@elettra.eu | +39 040 375 8028 | Deputy General Coordinator and Coordinator of IT at Elettra Sincrotrone Trieste |  | 
 CERIC-ERIC| Roccella| Dario| PMC Member | WP2, WP7 contributor | | dario.roccella@ceric-eric.eu | +39 040 375 8413 | Project Officer |  | 
 CERIC-ERIC| Carboni| Nicoletta| | **WP9 (lead)**  | | nicoletta.carboni@ceric-eric.eu | +39 040 375 8953 | Senior Communication Officer |  |
+CERIC-ERIC| Zennaro| Angela| | WP7 contributor | | angela.zennaro@ceric-eric.eu | +39 040 375 8979 | Industrial Liaison & Technology Transfer Officer |  | 
 CERIC-ERIC| Olivo| Alessandro| | WP3, WP4, WP6, WP2 contributor | | alessandro.olivo@ceric-eric.eu | +39 040 375 8515 | Software Engineer |  |
 CERIC-ERIC| Coghetto | Emiliano| | WP3, WP4, WP6 contributor | | emiliano.coghetto@ceric-eric.eu | +39 040 375 8747 | Software Engineer |  |
 CERIC-ERIC| De Simone| Marco | | WP3, WP4, WP6, WP8 contributor | | marco.desimone@ceric-eric.eu | +39 040 375 8606 | System Administrator |  |
