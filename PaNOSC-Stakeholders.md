@@ -34,7 +34,7 @@ CERIC-ERIC| Coghetto | Emiliano| | WP3, WP4, WP6 contributor | | emiliano.coghet
 CERIC-ERIC| De Simone| Marco | | WP3, WP4, WP6, WP8 contributor | | marco.desimone@ceric-eric.eu | +39 040 375 8606 | System Administrator |  |
 CERIC-ERIC| Hafner | Aljoša | | WP5, WP9 contributor | | aljosa.hafner@ceric-eric.eu;  | +39 040 375 8666 | Computational Scientist |  |
 CERIC-ERIC| Lorenzon | Andrea | | WP3, WP4, WP5, WP9 contributor | | andrea.lorenzon@ceric-eric.eu;  |  | Computational Scientist |  |
-ILL| Perrin| Jean-François| | **WP6 (lead)**, ALL (contributor) | | perrin@ill.eu | | Head of IT Services |  |
+ILL| Perrin| Jean-François| | **WP6 (lead)**, ALL (contributor) | | jean-francois.perrin@esrf.fr | | Head of Systems and Communications |  |
 ILL| Hall| Jamie| | WP2, WP3, WP4, WP6 contributor | | hall@ill.eu | | Senior developer |  |
 ELI-DC| Gliksohn| Florian| PMC Member| | | florian.gliksohn@eli-laser.eu | +420 774 929 347 | Associate Director | 0000-0002-0500-7215 |  |
 ELI-DC| Weeks| Allen| EB Member| | | allen.weeks@eli-laser.eu | +36 30 781 3081‬ | Director General |  |
@@ -60,9 +60,9 @@ Summary table with Executive Board and Project Management committee members:
 | Partner | Project Management Committee Member  | Executive Board Member | 
 | ------- | ------------------------------------------- | -------------------------------  |
 | ESRF | Andy Gotz | Rudolf Dimper ✔ |
-| ILL | Jean-Francois Perrin | Mark Johnson ✔ |
+| ILL | Philippe le Brouster | Mark Johnson ✔ |
 | EuXFEL | Hans Fangohr  |  Thomas Tschentscher ✔ |
-| ELI-DC | Florian Gliksohn | Allen Weeks |
+| ELI-DC | Florian Gliksohn | Allen Weeks ✔ |
 | ESS | Petra Aulin |  Jonathan Taylor ✔ |
 | CERIC-ERIC | Dario Roccella | Jana Kolar ✔ |
 | EGI | Giuseppe La Rocca | Tiziana Ferrari ✔|
@@ -78,7 +78,7 @@ Summary table with WP leaders:
 | WP3 - Data Catalog Services | Tobias Richter | ESS |  | WP 3: EOSC data catalogue services | Alun Ashton | alun.ashton@psi.ch |
 | WP4 - Data Analysis Services | Hans Fangohr | XFEL.eu |  | WP 4: EOSC data analysis services | Anton Barty | anton.barty@desy.de |
 | WP5 - VIrtual Neutron and x-raY Laboratory (VINYL) | Juncheng E | XFEL.eu |  | N/A | N/A | N/A |
-| WP6 - EOSC Integration | Jean-François Perrin | ILL |  | N/A | Patrick Fuhrmann | patrick.fuhrmann@desy.de |
+| WP6 - EOSC Integration | Jean-François Perrin | ESRF|  | N/A | Patrick Fuhrmann | patrick.fuhrmann@desy.de |
 | WP7 - Sustainability | Roberto Pugliese | CERIC-ERIC |  | WP 1: Management and sustainability | Sophie Servan | sophie.servan@desy.de |
 | WP8 - Staff and User Training | Thomas Rod | ESS |  | WP 5: Training activities through EOSC platforms | Nazaré Guimard | nazare.guimard@synchrotron-soleil.fr | 
 | WP9 - Outreach/Communication and Dissemination/Impact | Nicoletta Carboni | CERIC-ERIC |  | WP 6: Outreach, dissemination and communication | Isabelle Boscaro-Clarke | isabelle.boscaro-clarke@diamond.ac.uk |
