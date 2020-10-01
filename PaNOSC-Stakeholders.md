@@ -77,7 +77,7 @@ Summary table with WP leaders:
 | WP2 - Data Policy and Stewardship | Andy Gotz | ESRF |  | WP 2: Enabling FAIR data | Brian Matthews | brian.matthews@stfc.ac.uk |
 | WP3 - Data Catalog Services | Tobias Richter | ESS |  | WP 3: EOSC data catalogue services | Alun Ashton | alun.ashton@psi.ch |
 | WP4 - Data Analysis Services | Hans Fangohr | XFEL.eu |  | WP 4: EOSC data analysis services | Anton Barty | anton.barty@desy.de |
-| WP5 - VIrtual Neutron and x-raY Laboratory (VINYL) | Juncheng E | XFEL.eu |  | N/A | N/A | N/A |
+| WP5 - VIrtual Neutron and x-raY Laboratory (VINYL) | Carsten Fortmann-Grote | XFEL.eu |  | N/A | N/A | N/A |
 | WP6 - EOSC Integration | Jean-François Perrin | ESRF|  | N/A | Patrick Fuhrmann | patrick.fuhrmann@desy.de |
 | WP7 - Sustainability | Ornela de Giacomo | CERIC-ERIC |  | WP 1: Management and sustainability | Sophie Servan | sophie.servan@desy.de |
 | WP8 - Staff and User Training | Thomas Rod | ESS |  | WP 5: Training activities through EOSC platforms | Nazaré Guimard | nazare.guimard@synchrotron-soleil.fr | 
