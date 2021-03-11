@@ -44,15 +44,15 @@ Upcoming deliverables & milestones:
 ## WP4 : Data Analysis Services
 WP Leader: Fabio Dall'Antonia (Sandor and Hans have led this WP in the past)
 
-| Partner | Correspondent | Pilot PaN Portal | PaN Portal v2 in use at site | PaN Portal includes Search API | PaN Portal includes VISA | PaN Portal includes Jupyter | PaN Portal allows data transfer |PaN Portal registered in EOSC | ? | 
-|------   | ------ |    ------ | ------ | ------ |   ------ |   ------ |  ------ |   ------ | ------ | 
-| ESRF  | ??             | ✓ | ✓ Yes, ✓ or NO |  |  |  |  |  |  | 
-| ILL   | ??             | ✓ |  |  |  |  |  |   |  | 
-| ESS   | ?              | ✓ |  |  |  |  |  |   |  | 
-| XFEL  | F Dall'Antonia | ✓ |  |  |  |  |  |   |  | 
-| CERIC | ?              | ✓ |  |  |  |  |  |   |  | 
-| ELI   | ?              | ✓ |  |  |  |  |  |   |  | 
-| EGI   | ?              | ✓ |  |  |  |  |  |   |  | 
+| Partner | Correspondent | Pilot PaN Portal | PaN Portal v2 in use at site | PaN Portal includes Search API | PaN Portal includes VISA | PaN Portal includes Jupyter | PaN Portal allows data transfer | PaN Portal includes simulation (WP5) | PaN Portal registered in EOSC | ? | 
+|------   | ------ |    ------ | ------ | ------ |   ------ |   ------ |  ------ |   ------ |  ------ | ------ | 
+| ESRF  | ??             | ✓ | ✓ Yes, ✓ or NO |  |  |  |  |  |  |  |
+| ILL   | ??             | ✓ |  |  |  |  |  |   |  |  |
+| ESS   | ?              | ✓ |  |  |  |  |  |   |  |  |
+| XFEL  | F Dall'Antonia | ✓ |  |  |  |  |  |   |  |  |
+| CERIC | ?              | ✓ |  |  |  |  |  |   |  |  |
+| ELI   | ?              | ✓ |  |  |  |  |  |   |  |  |
+| EGI   | ?              | ✓ |  |  |  |  |  |   |  |  |
 
 Upcoming deliverables & milestones: 
 * IMS4.3a KPI snapshot M30 (May 2021)
@@ -63,3 +63,23 @@ Upcoming deliverables & milestones:
 
 
 ***
+## WP5 : VIrtual Neutron and x-raY Laboratory (VINYL) 
+WP Leader: Carsten Fortmann-Grote (supported by Juncheng E)
+
+| Partner | Correspondent | Adopt OpenPMD | Adopt NeXus | integration in PaN Portal | OASYS is a remote service | COMSYL is a remote service | Dictionary of simulation Jupyter Notebooks | ? | ? | 
+|------   | ------ |    ------ | ------ | ------ |   ------ |   ------ |  ------ |   ------ | ------ | 
+| ESRF  | ??             | ✓ | ✓ Yes, ✓ or NO |  |  |  |  |  |  | 
+| ILL   | ??             | ✓ |  |  |  |  |  |   |  | 
+| ESS   | ?              | ✓ |  |  |  |  |  |   |  | 
+| XFEL  | F Dall'Antonia | ✓ |  |  |  |  |  |   |  | 
+| CERIC | ?              | ✓ |  |  |  |  |  |   |  | 
+| ELI   | ?              | ✓ |  |  |  |  |  |   |  | 
+| EGI   | ?              | ✓ |  |  |  |  |  |   |  | 
+
+Upcoming deliverables & milestones: 
+* IMS5.2b report on user feedback of simulation services M36 (November 2021)
+* D5.3 Documented simulation tasks executable M42 (May 2022)
+* MS5.3 VINYL software release M42 (May 2022)
+* D5.4 Software tested & released including interactive simulation & analysis workflow M48 (November 2022)
+* MS5.4 Validation of simulation services M48 (November 2022)
+
