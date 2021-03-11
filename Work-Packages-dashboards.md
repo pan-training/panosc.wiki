@@ -39,3 +39,27 @@ Upcoming deliverables & milestones:
 * D3.2 Demonstrator implementation M28 (March 2021)
 * MS3.3 Catalog Integration Best Practices Meeting M30 (May 2021)
 * D3.3 Catalog Service M40 (March 2022)
+
+***
+## WP4 : Data Analysis Services
+WP Leader: Fabio Dall'Antonia (Sandor and Hans have led this WP in the past)
+
+| Partner | Correspondent | Pilot PaN Portal | PaN Portal v2 in use at site | PaN Portal includes Search API | PaN Portal includes VISA | PaN Portal includes Jupyter | PaN Portal allows data transfer |PaN Portal registered in EOSC | ? | 
+|------   | ------ |    ------ | ------ | ------ |   ------ |   ------ |  ------ |   ------ | ------ | 
+| ESRF  | ??             | ✓ | ✓ Yes, ✓ or NO |  |  |  |  |  |  | 
+| ILL   | ??             | ✓ |  |  |  |  |  |   |  | 
+| ESS   | ?              | ✓ |  |  |  |  |  |   |  | 
+| XFEL  | F Dall'Antonia | ✓ |  |  |  |  |  |   |  | 
+| CERIC | ?              | ✓ |  |  |  |  |  |   |  | 
+| ELI   | ?              | ✓ |  |  |  |  |  |   |  | 
+| EGI   | ?              | ✓ |  |  |  |  |  |   |  | 
+
+Upcoming deliverables & milestones: 
+* IMS4.3a KPI snapshot M30 (May 2021)
+* IMS4.4a PaN Portal v2.0 M33 (August 2021)
+* D4.3 Remote desktop and Jupyter analysis service deployed at EOSC M42 (May 2022)
+* MS4.2 Data Analysis Services accessible through the EOSC M42 (May 2022)
+* D4.4 Publicly accessible demostrator M48 (November 2022)
+
+
+***
