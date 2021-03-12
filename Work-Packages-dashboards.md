@@ -103,3 +103,31 @@ Upcoming deliverables & milestones:
 * D6.3 Integration of the PaN AAI into the EOSC M36 (November 2021)
 * MS6.3 Second release of PaNOSC series, data and resources M36 (November 2021)
 * D6.5 Report on EOSC integration M48 (November 2022)
+
+***
+## WP7 :Sustainability
+WP Leader: Ornela de Giacomo
+
+| Partner | Correspondent | Cost Analysis| Feedback draft B Model | Feedback draft sustainability plan | Questionnaire agreed | Questionnaire Shared | B Model endorsed | Sustainability Plan endorsed | ? | 
+|------   | ------ |    ------ | ------ | ------ |   ------ |   ------ |  ------ |   ------ | ------ | 
+| ESRF  | R Dimper      | ✓ | ✓ Yes, ✓ or NO |  |  |  |  |  |  | 
+| ILL   | ??             | ✓ |  |  |  |  |  |   |  | 
+| ESS   | ?              | ✓ |  |  |  |  |  |   |  | 
+| XFEL  | ?              | ✓ |  |  |  |  |  |   |  | 
+| CERIC | O De Giacomo   | ✓ |  |  |  |  |  |   |  | 
+| ELI   | ?              | ✓ |  |  |  |  |  |   |  | 
+| EGI   | ?              | ✓ |  |  |  |  |  |   |  | 
+
+Upcoming deliverables & milestones: 
+* D7.2 PaN EOSC metrics and cost model M36 (November 2021)
+* D7.3 PaN EOSC Business model M42 (May 2022)
+* D7.4 PaN EOSC Sustainability Plan M48 (November 2022)
+* MS7.2 Final Sustainability Plan M48 (November 2022)
+
+and several Internal milestones:
+* IMS7.06 Refinement of the metrics, according to the stakeholders consultation and first implementations M35 (October 2021)
+* IMS7.08 Development of the first draft business model M31 (June 2021)
+* IMS7.09 Refinement of the business model and development of the funding model M40 (March 2022)
+* IMS7.11 Development of the outline of the sustainability plan M33 (August 2021)
+* IMS7.12 Development of the full sustainability plan M45 (August 2022)
+* IMS7.13 Final version of the sustainability plan M48 (November 2022)
