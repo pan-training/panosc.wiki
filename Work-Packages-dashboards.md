@@ -83,3 +83,23 @@ Upcoming deliverables & milestones:
 * D5.4 Software tested & released including interactive simulation & analysis workflow M48 (November 2022)
 * MS5.4 Validation of simulation services M48 (November 2022)
 
+***
+## WP6 :EOSC Integration
+WP Leader: Jean-François Perrin
+
+| Partner | Correspondent | Adopt AAI w/ EduGain| WP3 implements AAI | WP4 implements AAI | WP5 implements AAI | Data Transfer in production | Software Catalogue | Cloud Procurement | Integrate local resources in EOSC | 
+|------   | ------ |    ------ | ------ | ------ |   ------ |   ------ |  ------ |   ------ | ------ | 
+| ESRF  | JF Perrin      | ✓ | ✓ Yes, ✓ or NO |  |  |  |  |  |  | 
+| ILL   | ??             | ✓ |  |  |  |  |  |   |  | 
+| ESS   | ?              | ✓ |  |  |  |  |  |   |  | 
+| XFEL  | ?              | ✓ |  |  |  |  |  |   |  | 
+| CERIC | ?              | ✓ |  |  |  |  |  |   |  | 
+| ELI   | ?              | ✓ |  |  |  |  |  |   |  | 
+| EGI   | ?              | ✓ |  |  |  |  |  |   |  | 
+
+Upcoming deliverables & milestones: 
+* **D6.4 Demonstration of the PaN software catalogue integration into EOSC** M24 (November 2020) **LATE**
+* D6.2 Integration of local compute resources in to the EOSC cloud M36 (November 2021)
+* D6.3 Integration of the PaN AAI into the EOSC M36 (November 2021)
+* MS6.3 Second release of PaNOSC series, data and resources M36 (November 2021)
+* D6.5 Report on EOSC integration M48 (November 2022)
