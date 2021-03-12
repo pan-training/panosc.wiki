@@ -84,7 +84,7 @@ Upcoming deliverables & milestones:
 * MS5.4 Validation of simulation services M48 (November 2022)
 
 ***
-## WP6 :EOSC Integration
+## WP6 : EOSC Integration
 WP Leader: Jean-François Perrin
 
 | Partner | Correspondent | Adopt AAI w/ EduGain| WP3 implements AAI | WP4 implements AAI | WP5 implements AAI | Data Transfer in production | Software Catalogue | Cloud Procurement | Integrate local resources in EOSC | 
@@ -105,7 +105,7 @@ Upcoming deliverables & milestones:
 * D6.5 Report on EOSC integration M48 (November 2022)
 
 ***
-## WP7 :Sustainability
+## WP7 : Sustainability
 WP Leader: Ornela de Giacomo
 
 | Partner | Correspondent | Cost Analysis| Feedback draft B Model | Feedback draft sustainability plan | Questionnaire agreed | Questionnaire Shared | B Model endorsed | Sustainability Plan endorsed | ? | 
