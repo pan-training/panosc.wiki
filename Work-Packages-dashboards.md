@@ -25,15 +25,15 @@ Upcoming deliverables & milestones:
 ## WP3 : Data Catalog Services
 WP Leader: Tobias Richter
 
-| Partner | Correspondents | API defined | API end point | API Authentication | API integrated with data sources | Demonstrator | Test Harness | OpenAIRE compatibility | API in PaNOSC Portal | API registered in EOSC |
-|------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | 
-| ESRF  | A de Maria | ✓ | Yes, ✓ or NO |  |  |  |  |  |  |  | 
-| ILL   | S Caunt   | ✓ |  |  |  |  |  |  |  |  | 
-| ESS   | T Richter | ✓ |  |  |  |  |  |  |  |  | 
-| XFEL  | ?         | ✓ |  |  |  |  |  |  |  |  | 
-| CERIC | ?         | ✓ |  |  |  |  |  |  |  |  | 
-| ELI   | ?         | ✓ |  |  |  |  |  |  |  |  | 
-| EGI   | ?         | ✓ |  |  |  |  |  |  |  |  | 
+| Partner | Correspondents | API defined | API end point | OAI-PMH | API Authentication | API integrated with data sources | Demonstrator | Test Harness | OpenAIRE compatibility | API in PaNOSC Portal | API registered in EOSC |
+|------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | 
+| ESRF  | A de Maria | ✓ | Yes, ✓ or NO |  |  |  |  |  |  |  |  | 
+| ILL   | S Caunt   | ✓ |  |  |  |  |  |  |  |  |  |
+| ESS   | T Richter | ✓ |  |  |  |  |  |  |  |  |  |
+| XFEL  | ?         | ✓ |  |  |  |  |  |  |  |  |  |
+| CERIC | ?         | ✓ |  |  |  |  |  |  |  |  |  |
+| ELI   | ?         | ✓ |  |  |  |  |  |  |  |  |  |
+| EGI   | ?         | ✓ |  |  |  |  |  |  |  |  |  |
 
 Upcoming deliverables & milestones: 
 * D3.2 Demonstrator implementation M28 (March 2021)
@@ -131,3 +131,26 @@ and several Internal milestones:
 * IMS7.11 Development of the outline of the sustainability plan M33 (August 2021)
 * IMS7.12 Development of the full sustainability plan M45 (August 2022)
 * IMS7.13 Final version of the sustainability plan M48 (November 2022)
+
+***
+
+## WP8 : Staff and User Training
+WP Leader: Thomas Rod
+
+| Partner | Correspondent | Created content in pan-learning.org | Jupyter content created | pan-learning showcases Search API | pan-learning showcases PaN Portal | pan-learning showcases WP5's software | users attended school | At least 3 courses created | ? | 
+|------   | ------ |    ------ | ------ | ------ |   ------ |   ------ |  ------ |   ------ | ------ | 
+| ESRF  | ??      | ✓ | ✓ Yes, ✓ or NO |  |  |  |  |  |  | 
+| ILL   | ??             | ✓ |  |  |  |  |  |   |  | 
+| ESS   | Thomas Rod             | ✓ |  |  |  |  |  |   |  | 
+| XFEL  | ?              | ✓ |  |  |  |  |  |   |  | 
+| CERIC | ?   | ✓ |  |  |  |  |  |   |  | 
+| ELI   | ?              | ✓ |  |  |  |  |  |   |  | 
+| EGI   | ?              | ✓ |  |  |  |  |  |   |  | 
+
+Upcoming deliverables & milestones: 
+* MS8.4 Jpyter integrated with e-learning platform M30 (May 2021)
+* MS8.5 e-learning virtual facilities M36 (November 2021)
+* D8.1 Report on lessons learned and future prospects for adopting best practices on data stewardship at PaNOSC facilities M32 (July 2021)
+* D8.2 Report on lessons learned adn future prospects for adopting e-learning platform at the PaNOSC facilities M42 (May 2022)
+* D8.3 Teaching material for users of PaNOSC services, FAIR principles and the PaNOSC facilities accessible in the e-learning platform M42 (May 2022)
+* D8.4 Closing report including report from summer school M48 (November 2022)
