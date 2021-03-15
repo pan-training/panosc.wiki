@@ -154,3 +154,21 @@ Upcoming deliverables & milestones:
 * D8.2 Report on lessons learned adn future prospects for adopting e-learning platform at the PaNOSC facilities M42 (May 2022)
 * D8.3 Teaching material for users of PaNOSC services, FAIR principles and the PaNOSC facilities accessible in the e-learning platform M42 (May 2022)
 * D8.4 Closing report including report from summer school M48 (November 2022)
+
+***
+
+## [WP9 : Outreach/Communication and Dissemination/Impact](#WP9)
+WP Leader: Nicoletta Carboni
+
+| Partner | Correspondent | Interviewed | Provided 5+ use cases | Provided 10+ use cases | PaNOSC in 2021 user meeting | PaNOSC in 2022 user meeting | Provided 1-minute video | ?? | ? | 
+|------   | ------ |    ------ | ------ | ------ |   ------ |   ------ |  ------ |   ------ | ------ | 
+| ESRF  | ??      | ✓ | ✓ Yes, ✓ or NO |  |  |  |  |  |  | 
+| ILL   | ??             | ✓ |  |  |  |  |  |   |  | 
+| ESS   | ?            | ✓ |  |  |  |  |  |   |  | 
+| XFEL  | ?              | ✓ |  |  |  |  |  |   |  | 
+| CERIC | Nicoletta Carboni   | ✓ |  |  |  |  |  |   |  | 
+| ELI   | ?              | ✓ |  |  |  |  |  |   |  | 
+| EGI   | ?              | ✓ |  |  |  |  |  |   |  | 
+
+Upcoming deliverables & milestones: 
+* D9.4 Dissemination and Outreach activities M48 (November 2022)
