@@ -157,7 +157,7 @@ Upcoming deliverables & milestones:
 
 ***
 
-## [WP9 : Outreach/Communication and Dissemination/Impact](#WP9)
+## [WP9 : Outreach/Communication and Dissemination/Impact](#wp9)
 WP Leader: Nicoletta Carboni
 
 | Partner | Correspondent | Interviewed | Provided 5+ use cases | Provided 10+ use cases | PaNOSC in 2021 user meeting | PaNOSC in 2022 user meeting | Provided 1-minute video | ?? | ? | 
