@@ -1,17 +1,16 @@
 Draft page to create WP dashboards, so it is easy to follow the WPs:
 
 ## WP2 : Data Policy & Stewardship
-WP Leader: Andy Gotz
+WP Leader: Andy Gotz (ESRF)
 
-| Partner | Correspondent | Common DP Published | DP approved | DP implemented | Facility honors FAIR | DMP template agreed | DMP templated implemented | Dataset certified FAIR | ? | 
-|------   | ------ |    ------ | ------ | ------ |   ------ |   ------ |  ------ |   ------ | ------ | 
-| ESRF  | A Gotz | ✓ | ✓ Yes, ✓ or NO |  |  |  |  |  |  | 
-| ILL   | ??     | ✓ |  |  |  |  |  |   |  | 
-| ESS   | ?      | ✓ |  |  |  |  |  |   |  | 
-| XFEL  | ?      | ✓ |  |  |  |  |  |   |  | 
-| CERIC | ?      | ✓ | ✓ |  |  |  |  |   |  | 
-| ELI   | ?      | ✓ |  |  |  |  |  |   |  | 
-| EGI   | ?      | ✓ |  |  |  |  |  |   |  | 
+| Partner | Correspondent | DP before PaNOSC | PaNOSC DP approved | DP implemented |  DMP approved | DMP implemented | Data portal| Findable | Accessible | Interoperable | Reusable | 
+|------   | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
+| ESRF  | A.Gotz | ✓ | in progress | yes  (42 beamlines) | - | - | https://data.esrf.fr | - | - | - | - | 
+| ILL   | E.Le Gall | ✓ |  |  |  |  |  |   |  | |  | 
+| ESS   | J.Taylor | ✓ |  |  |  |  |  |   |  | |  | 
+| XFEL  | K.Wrona | ✓ |  |  |  |  |  |   |  | |  | 
+| CERIC | D.Rocella | ✓ | ✓ |  |  |  |  |   |  | |  | 
+| ELI   | T.Ivănoaica | ✓ |  |  |  |  |  |   |  | |  | 
 
 Upcoming deliverables & milestones: 
 * **D2.3 Guidelines in best practices M24 (November 2020)**
