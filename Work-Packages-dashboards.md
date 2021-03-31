@@ -165,7 +165,7 @@ WP Leader: Nicoletta Carboni
 | ILL   | Steph Monfront | | NO |  |  |  |  |   |  | 
 | ESS   | James Tierney, Lenka Petkova, Margaret Armstrong |  | NO |  |  |  |  |   |  | 
 | XFEL  | Bernd Ebeling | | ✓ |  |  |  |  |   |  | 
-| CERIC | Nicoletta Carboni   | NO |  |  |  |  |  |   |  | 
+| CERIC | Nicoletta Carboni   | | NO |  |  |  |  |   |  | 
 | ELI   | Dóra Vörös |  | NO  |  |  |  |  |   |  | 
 | EGI   | Dimple Sokartara |  | NO |  |  |  |  |   |  | 
 
