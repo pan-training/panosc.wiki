@@ -7,9 +7,9 @@ WP Leader: Andy Gotz (ESRF)
 |------   | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
 | ESRF  | A.Gotz | ✓ | in progress | yes  (42 beamlines) | - | - | https://data.esrf.fr | - | - | - | - | 
 | ILL   | E.Le Gall | ✓ | on hold  |  |  |  |  |   |  | |  | 
-| ESS   | J.Taylor | ✓ | in progress |  |  |  |  |   |  | |  | 
+| ESS   | J.Taylor | ✓ | in progress |  |  |  | https://scicat.ess.eu/ |   |  | |  | 
 | EuXFEL  | K.Wrona | ✓ | in progress |  |  |  | https://in.xfel.eu/metadata |   |  | |  | 
-| CERIC | D.Rocella | only partially | approved |  |  |  |  |   |  | |  | 
+| CERIC | D.Rocella | only partially | approved |  |  |  | https://vuo.elettra.trieste.it/pls/vuo/open_access_data_portal.show_search |   |  | |  | 
 | ELI   | T.Ivănoaica | no | in progress |  |  |  |  |   |  | |  | 
 
 Upcoming deliverables & milestones: 
