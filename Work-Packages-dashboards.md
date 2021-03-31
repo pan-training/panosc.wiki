@@ -6,11 +6,11 @@ WP Leader: Andy Gotz (ESRF)
 | Partner | Correspondent | DP before PaNOSC | PaNOSC DP approved | DP implemented |  DMP approved | DMP implemented | Data portal| Findable | Accessible | Interoperable | Reusable | 
 |------   | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
 | ESRF  | A.Gotz | ✓ | in progress | yes  (42 beamlines) | - | - | https://data.esrf.fr | - | - | - | - | 
-| ILL   | E.Le Gall | ✓ |  |  |  |  |  |   |  | |  | 
-| ESS   | J.Taylor | ✓ |  |  |  |  |  |   |  | |  | 
-| XFEL  | K.Wrona | ✓ |  |  |  |  |  |   |  | |  | 
-| CERIC | D.Rocella | only partially | ✓ |  |  |  |  |   |  | |  | 
-| ELI   | T.Ivănoaica | no |  |  |  |  |  |   |  | |  | 
+| ILL   | E.Le Gall | ✓ | on hold  |  |  |  |  |   |  | |  | 
+| ESS   | J.Taylor | ✓ | in progress |  |  |  |  |   |  | |  | 
+| XFEL  | K.Wrona | ✓ | in progress |  |  |  |  |   |  | |  | 
+| CERIC | D.Rocella | only partially | approved |  |  |  |  |   |  | |  | 
+| ELI   | T.Ivănoaica | no | in progress |  |  |  |  |   |  | |  | 
 
 Upcoming deliverables & milestones: 
 * **D2.3 Guidelines in best practices M24 (November 2020)**
