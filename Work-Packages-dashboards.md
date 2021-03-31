@@ -9,8 +9,8 @@ WP Leader: Andy Gotz (ESRF)
 | ILL   | E.Le Gall | ✓ |  |  |  |  |  |   |  | |  | 
 | ESS   | J.Taylor | ✓ |  |  |  |  |  |   |  | |  | 
 | XFEL  | K.Wrona | ✓ |  |  |  |  |  |   |  | |  | 
-| CERIC | D.Rocella | ✓ | ✓ |  |  |  |  |   |  | |  | 
-| ELI   | T.Ivănoaica | ✓ |  |  |  |  |  |   |  | |  | 
+| CERIC | D.Rocella | only partially | ✓ |  |  |  |  |   |  | |  | 
+| ELI   | T.Ivănoaica | no |  |  |  |  |  |   |  | |  | 
 
 Upcoming deliverables & milestones: 
 * **D2.3 Guidelines in best practices M24 (November 2020)**
