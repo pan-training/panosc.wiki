@@ -161,13 +161,13 @@ WP Leader: Nicoletta Carboni
 
 | Partner | Correspondent | Interviewed | Provided 5+ use cases | Provided 10+ use cases | PaNOSC in 2021 user meeting | PaNOSC in 2022 user meeting | Provided 1-minute video | ?? | ? | 
 |------   | ------ |    ------ | ------ | ------ |   ------ |   ------ |  ------ |   ------ | ------ | 
-| ESRF  | Delphine Chenevier | ✓ | ✓ Yes, ✓ or NO |  |  |  |  |  |  | 
-| ILL   | Steph Monfront | ✓ |  |  |  |  |  |   |  | 
+| ESRF  | Delphine Chenevier | | ✓ Yes, ✓ or NO |  |  |  |  |  |  | 
+| ILL   | Steph Monfront | |  |  |  |  |  |   |  | 
 | ESS   | James Tierney, Lenka Petkova, Margaret Armstrong | ✓ |  |  |  |  |  |   |  | 
-| XFEL  | Bernd Ebeling | ✓ |  |  |  |  |  |   |  | 
+| XFEL  | Bernd Ebeling | |  |  |  |  |  |   |  | 
 | CERIC | Nicoletta Carboni   | ✓ |  |  |  |  |  |   |  | 
-| ELI   | Dóra Vörös | ✓ |  |  |  |  |  |   |  | 
-| EGI   | Dimple Sokartara | ✓ |  |  |  |  |  |   |  | 
+| ELI   | Dóra Vörös |  |  |  |  |  |  |   |  | 
+| EGI   | Dimple Sokartara |  |  |  |  |  |  |   |  | 
 
 Upcoming deliverables & milestones: 
 * D9.4 Dissemination and Outreach activities M48 (November 2022)
