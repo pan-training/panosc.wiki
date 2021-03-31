@@ -46,7 +46,7 @@ WP Leader: Fabio Dall'Antonia (Sandor and Hans have led this WP in the past)
 | Partner | Correspondent | Pilot PaN Portal | PaN Portal v2 in use at site | PaN Portal includes Search API | PaN Portal includes VISA | PaN Portal includes Jupyter | PaN Portal allows data transfer | PaN Portal includes simulation (WP5) | PaN Portal registered in EOSC | ? | 
 |------   | ------ |    ------ | ------ | ------ |   ------ |   ------ |  ------ |   ------ |  ------ | ------ | 
 | ESRF  | ??             | ✓ | ✓ Yes, ✓ or NO |  |  |  |  |  |  |  |
-| ILL   | ??             | ✓ |  |  |  |  |  |   |  |  |
+| ILL   | Jamie Hall             | ✓ |  |  |  |  |  |   |  |  |
 | ESS   | ?              | ✓ |  |  |  |  |  |   |  |  |
 | XFEL  | F Dall'Antonia | ✓ |  |  |  |  |  |   |  |  |
 | CERIC | ?              | ✓ |  |  |  |  |  |   |  |  |
