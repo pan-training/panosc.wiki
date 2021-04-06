@@ -43,14 +43,14 @@ Upcoming deliverables & milestones:
 ## WP4 : Data Analysis Services
 WP Leader: Fabio Dall'Antonia (Sandor and Hans have led this WP in the past)
 
-| Partner | Correspondent | Pilot PaN Portal | PaN Portal v2 in use at site | PaN Portal includes Search API | PaN Portal includes VISA | PaN Portal includes Jupyter | PaN Portal allows data transfer | PaN Portal includes simulation (WP5) | PaN Portal registered in EOSC | ? | 
+| Partner | Correspondent | Pilot PaN Portal | PaN Portal v2 in use at site | PaN Portal includes Search API | PaN Portal includes Remote desktop | PaN Portal includes Jupyter | PaN Portal allows data transfer | PaN Portal includes simulation (WP5) | PaN Portal registered in EOSC | ? | 
 |------   | ------ |    ------ | ------ | ------ |   ------ |   ------ |  ------ |   ------ |  ------ | ------ | 
 | ESRF  | ??             | ✓ | ✓ Yes, ✓ or NO |  |  |  |  |  |  |  |
 | ILL   | Jamie Hall             | ✓ |  |  |  |  |  |   |  |  |
 | ESS   | ?              | ✓ |  |  |  |  |  |   |  |  |
-| XFEL  | F Dall'Antonia | ✓ |  |  |  |  |  |   |  |  |
+| XFEL  | F Dall'Antonia | ✓ | [ideally end 2021 / early 2022] | ✓ | ✓ | ✓ | [TBC] | ✓ |   |   |
 | CERIC | ?              | ✓ |  |  |  |  |  |   |  |  |
-| ELI   | ?              | ✓ |  |  |  |  |  |   |  |  |
+| ELI   | T Ivanoaica    | ✓ |  |  |  |  |  |   |  |  |
 | EGI   | ?              | ✓ |  |  |  |  |  |   |  |  |
 
 Upcoming deliverables & milestones: 
