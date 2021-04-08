@@ -162,7 +162,7 @@ WP Leader: Nicoletta Carboni
 | Partner | Correspondent | Interviewed | Provided 5+ use cases | Provided 10+ use cases | PaNOSC in 2021 user meeting | PaNOSC in 2022 user meeting | Provided 1-minute video | ?? | ? | 
 |------   | ------ |    ------ | ------ | ------ |   ------ |   ------ |  ------ |   ------ | ------ | 
 | ESRF  | Delphine Chenevier | | NO |  |  |  |  |  |  | 
-| ILL   | Steph Monfront | | NO |  |  |  |  |   |  | 
+| ILL   | Steph Monfront | YES | NO |  |  |  |  |   |  | 
 | ESS   | James Tierney, Lenka Petkova, Margaret Armstrong |  | NO |  |  |  |  |   |  | 
 | XFEL  | Bernd Ebeling | | ✓ |  |  |  |  |   |  | 
 | CERIC | Nicoletta Carboni   | | NO |  |  |  |  |   |  | 
