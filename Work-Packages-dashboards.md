@@ -65,22 +65,29 @@ Upcoming deliverables & milestones:
 ## WP5 : VIrtual Neutron and x-raY Laboratory (VINYL) 
 WP Leader: Carsten Fortmann-Grote (supported by Juncheng E)
 
-| Partner | Correspondent | Adopt OpenPMD | Adopt NeXus | integration in PaN Portal | OASYS is a remote service | COMSYL is a remote service | Dictionary of simulation Jupyter Notebooks | ? | ? | 
-|------   | ------ |    ------ | ------ | ------ |   ------ |   ------ |  ------ |   ------ | ------ | 
-| ESRF  | ??             | ✓ | ✓ Yes, ✓ or NO |  |  |  |  |  |  | 
-| ILL   | ??             | ✓ |  |  |  |  |  |   |  | 
-| ESS   | ?              | ✓ |  |  |  |  |  |   |  | 
-| XFEL  | F Dall'Antonia | ✓ |  |  |  |  |  |   |  | 
-| CERIC | ?              | ✓ |  |  |  |  |  |   |  | 
-| ELI   | ?              | ✓ |  |  |  |  |  |   |  | 
-| EGI   | ?              | ✓ |  |  |  |  |  |   |  | 
+| Partner | Correspondent | Adopt OpenPMD | Adopt NeXus | integration in PaN Portal | OASYS is a remote service | COMSYL is a remote service | Dictionary of simulation Jupyter Notebooks | 
+|----------|--------|------- |------- | ------ |   ------ |   ------ |  ------ |
+| ESRF  | M. Sanchez-Rio             | ✓ | ✓ Yes, ✓ or NO |  |  |  |  |
+| ILL   | Shervin Nourbakhsh             | ✓ |  |  |  |  |  |
+| ESS   | Mads Bertelsen             | ✓ |  |  |  |  |  |
+| XFEL  | C. Fortmann-Grote, Juncheng E | ✓ |  |  |  |  |
+| CERIC | Aljosa Haffner              | ✓ |  |  | ✓ |  |  |
+| ELI   | Mousumi Upadhyay Kahaly              | ✓ |  |  |  |  |  |
+| EGI   | NA              | NA | NA | NA  | NA | NA | NA |
 
 Upcoming deliverables & milestones: 
-* IMS5.2b report on user feedback of simulation services M36 (November 2021)
+* IMS 5.1 (Protocol for comparison of raw simulated to raw experimental data) -> https://github.com/PaNOSC-ViNYL/ViNYL-project/milestone/10, due April 2021
+* IMS 5.2 (Instrument database) https://github.com/PaNOSC-ViNYL/ViNYL-project/milestone/9, due July 2021
+* IMS 5.2b report on user feedback of simulation services M36 (November 2021)
+* IMS 5.3 (Jupyter notebooks for signal generation) https://github.com/PaNOSC-ViNYL/ViNYL-project/milestone/7 due May 2022
+* IMS 5.4 (Interfaces for simulations to instrument database) https://github.com/PaNOSC-ViNYL/ViNYL-project/milestone/12, due July 2022
+* IMS 5.5 (NOMAD interfaces) https://github.com/PaNOSC-ViNYL/ViNYL-project/milestone/13, due July 2022
 * D5.3 Documented simulation tasks executable M42 (May 2022)
 * MS5.3 VINYL software release M42 (May 2022)
 * D5.4 Software tested & released including interactive simulation & analysis workflow M48 (November 2022)
 * MS5.4 Validation of simulation services M48 (November 2022)
+
+
 
 ***
 ## WP6 : EOSC Integration
