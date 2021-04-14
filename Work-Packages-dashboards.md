@@ -114,15 +114,15 @@ Upcoming deliverables & milestones:
 ## WP7 : Sustainability
 WP Leader: Ornela de Giacomo
 
-| Partner | Correspondent | Cost Analysis| Feedback draft B Model | Feedback draft sustainability plan | Questionnaire agreed | Questionnaire Shared | B Model endorsed | Sustainability Plan endorsed | ? | 
-|------   | ------ |    ------ | ------ | ------ |   ------ |   ------ |  ------ |   ------ | ------ | 
-| ESRF  | R Dimper      | ✓ | ✓ Yes, ✓ or NO |  |  |  |  |  |  | 
-| ILL   | ??             | ✓ |  |  |  |  |  |   |  | 
-| ESS   | ?              | ✓ |  |  |  |  |  |   |  | 
-| XFEL  | ?              | ✓ |  |  |  |  |  |   |  | 
-| CERIC | O De Giacomo   | ✓ |  |  |  |  |  |   |  | 
-| ELI   | ?              | ✓ |  |  |  |  |  |   |  | 
-| EGI   | ?              | ✓ |  |  |  |  |  |   |  | 
+| Partner | Correspondent | Cost collection| Cost analysis | Feedback draft B Models | Feedback draft sustainability plan | Questionnaire agreed | Questionnaire Shared | B Model endorsed | Sustainability Plan endorsed | ? | 
+|------   | ------ |    ------ | ------ | ------ | ------ |  ------ |   ------ |  ------ |   ------ | ------ | 
+| ESRF  | R Dimper, JF Perrin      | ✓ | ✓ Yes, ✓ or NO |  |  |  |  |  |  |  |
+| ILL   | Erwan Le Gall             | ✓ |  |  |  |  |  |   |  |  |
+| ESS   | Thomas Holm              | ✓ | ✓ |  |  |  |  |   |  |  |
+| XFEL  | F Dall'Antonia              |   |  |  |  |  |  |   |  | | 
+| CERIC | O De Giacomo, Angela Zennaro, Roberto Pugliese   | ✓ |  |  |  |  |  |   |  |  |
+| ELI   | T Ivanoaica, Florian Gliksohn          | ✓ |  |  |  |  |  |   |  |  |
+| EGI   | Giuseppe La Rocca              | NA | NA |  |  |  |  |   |  |  |
 
 Upcoming deliverables & milestones: 
 * D7.2 PaN EOSC metrics and cost model M36 (November 2021)
@@ -131,12 +131,14 @@ Upcoming deliverables & milestones:
 * MS7.2 Final Sustainability Plan M48 (November 2022)
 
 and several Internal milestones:
-* IMS7.06 Refinement of the metrics, according to the stakeholders consultation and first implementations M35 (October 2021)
-* IMS7.08 Development of the first draft business model M31 (June 2021)
-* IMS7.09 Refinement of the business model and development of the funding model M40 (March 2022)
-* IMS7.11 Development of the outline of the sustainability plan M33 (August 2021)
-* IMS7.12 Development of the full sustainability plan M45 (August 2022)
-* IMS7.13 Final version of the sustainability plan M48 (November 2022)
+* IMS7.01 Complete cost collection and eventually adjust scope (April 2021)
+* IMS7.02 First draft of Deliverable 7.2 (July 2021)
+* IMS7.03 Development of the first draft business models (December 2021)
+* IMS7.04 Development of the draft sustainability plan M43 (June 2022)
+* IMS7.05 Refinement of the metrics, according to the stakeholders consultation and first implementations M35 (October 2021)
+* IMS7.06 Refinement of the business model and development of the funding model M40 (March 2022)
+* IMS7.07 Development of the outline of the sustainability plan M33 (August 2021)
+* IMS7.08 Final version of the sustainability plan M48 (November 2022)
 
 ***
 
