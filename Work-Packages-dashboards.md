@@ -117,12 +117,12 @@ WP Leader: Ornela de Giacomo
 | Partner | Correspondent | Cost collection| Cost analysis | Feedback draft B Models | Feedback draft sustainability plan | Questionnaire agreed | Questionnaire Shared | B Model endorsed | Sustainability Plan endorsed | ? | 
 |------   | ------ |    ------ | ------ | ------ | ------ |  ------ |   ------ |  ------ |   ------ | ------ | 
 | ESRF  | R Dimper, JF Perrin      | ✓ | ✓ Yes, ✓ or NO |  |  |  |  |  |  |  |
-| ILL   | Erwan Le Gall             | ✓ |  |  |  |  |  |   |  |  |
-| ESS   | Thomas Holm              | ✓ | ✓ |  |  |  |  |   |  |  |
+| ILL   | E Le Gall             | ✓ |  |  |  |  |  |   |  |  |
+| ESS   | T Holm              | ✓ | ✓ |  |  |  |  |   |  |  |
 | XFEL  | F Dall'Antonia              |   |  |  |  |  |  |   |  | | 
-| CERIC | O De Giacomo, Angela Zennaro, Roberto Pugliese   | ✓ |  |  |  |  |  |   |  |  |
-| ELI   | T Ivanoaica, Florian Gliksohn          | ✓ |  |  |  |  |  |   |  |  |
-| EGI   | Giuseppe La Rocca              | NA | NA |  |  |  |  |   |  |  |
+| CERIC | O De Giacomo, A Zennaro, R Pugliese   | ✓ |  |  |  |  |  |   |  |  |
+| ELI   | T Ivanoaica, F Gliksohn          | ✓ |  |  |  |  |  |   |  |  |
+| EGI   | G La Rocca              | NA | NA |  |  |  |  |   |  |  |
 
 Upcoming deliverables & milestones: 
 * D7.2 PaN EOSC metrics and cost model M36 (November 2021)
