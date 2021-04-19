@@ -45,7 +45,7 @@ WP Leader: Fabio Dall'Antonia (Sandor and Hans have led this WP in the past)
 
 | Partner | Correspondent | Pilot PaN Portal | PaN Portal v2 in use at site | PaN Portal includes Search API | PaN Portal includes Remote desktop | PaN Portal includes Jupyter | PaN Portal allows data transfer | PaN Portal includes simulation (WP5) | PaN Portal registered in EOSC | ? | 
 |------   | ------ |    ------ | ------ | ------ |   ------ |   ------ |  ------ |   ------ |  ------ | ------ | 
-| ESRF  | Thomas Vicent / Andy Gotz  | ✓ | ✓ Yes, ✓ or NO |  |  |  |  |  |  |  |
+| ESRF  | Thomas Vincent / Andy Gotz  | ✓ | ✓ Yes, ✓ or NO |  |  |  |  |  |  |  |
 | ILL   | Jamie Hall             | ✓ |  |  |  |  |  |   |  |  |
 | ESS   | ?              | ✓ |  |  |  |  |  |   |  |  |
 | XFEL  | F Dall'Antonia | ✓ | [ideally end 2021 / early 2022] | ✓ | ✓ | ✓ | [TBC] | ✓ |   |   |
