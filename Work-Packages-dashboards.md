@@ -53,6 +53,8 @@ WP Leader: Fabio Dall'Antonia (Sandor and Hans have led this WP in the past)
 | ELI   | T Ivanoaica    | ✓ |  |  |  |  |  |   |  |  |
 | EGI   | ?              | ✓ |  |  |  |  |  |   |  |  |
 
+Columns specify goals, not current status
+
 Upcoming deliverables & milestones: 
 * IMS4.3a KPI snapshot M30 (May 2021)
 * IMS4.4a PaN Portal v2.0 M33 (August 2021)
