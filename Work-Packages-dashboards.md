@@ -47,7 +47,7 @@ WP Leader: Fabio Dall'Antonia (Sandor and Hans have led this WP in the past)
 |------   | ------ |    ------ | ------ | ------ |   ------ |   ------ |  ------ |   ------ |  ------ | ------ | 
 | ESRF  | Thomas Vincent / Andy Gotz  | ✓ | ✓ Yes, ✓ or NO |  |  |  |  |  |  |  |
 | ILL   | Jamie Hall             | ✓ |  |  |  |  |  |   |  |  |
-| ESS   | ?              | ✓ |  |  |  |  |  |   |  |  |
+| ESS   | Lottie Greenwood       | ✓ |  |  |  |  |  |   |  |  |
 | XFEL  | F Dall'Antonia | ✓ | [ideally end 2021 / early 2022] | ✓ | ✓ | ✓ | Globus | ✓ |   |   |
 | CERIC | Emiliano Coghetto | ✓ |  |  |  |  |  |   |  |  |
 | ELI   | T Ivanoaica    | ✓ |  |  |  |  |  |   |  |  |
