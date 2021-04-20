@@ -55,6 +55,21 @@ WP Leader: Fabio Dall'Antonia (Sandor and Hans have led this WP in the past)
 
 Columns specify goals, not current status
 
+[Extended version]
+
+| Partner | Correspondent | Pilot PaN Portal | PaN Portal v2 in use at site | | | PaN Portal includes Search API | | | PaN Portal includes Remote desktop | | | PaN Portal includes Jupyter | | | PaN Portal allows data transfer | | | PaN Portal includes simulation (WP5) | | | PaN Portal registered in EOSC |
+|------   | ------ |    ------ | ------ | ------ |   ------ |   ------ |  ------ |  ------ |  ------ |  ------ |  ------ |  ------ |  ------ |  ------ |  ------ |  ------ |  ------ |  ------ |  ------ |  ------ |  ------ |
+|  |  |  | aim | status | challenge | aim | status | challenge | aim | status | challenge | aim | status | challenge | aim | status | challenge | aim | status | challenge |   |
+| ESRF  | T Vincent, A Gotz | ✓ | ✓  |  | service migration | ✓ |  ?  | coordination with WP3  | ✓ |  |  | ✓ |  |  | ✓ |  |  | ✓ |   | coordination with WP5 | ?  |
+| ILL   | J Hall  | ✓ | ✓  |  | service migration | ✓ |  ?  | coordination with WP3  | ✓ | VISA/Guac |  | ✓ |  |  | ? |  |  | ? |   |  | ?  |
+| ESS   |   | ✓ | ✓  |  | service migration | ✓ |  ?  | coordination with WP3  | ✓ |  |  | ✓ |  |  | ? |  |  | ? |   |  |  ? |
+| XFEL  | F Dall'Antonia | ✓ | ✓ [end '21 / early '22] | demo + WIP | service migration | ✓ |  ?  | coordination with WP3  | ✓ | local: FastX |  | ✓ [Jhub-based] | local: Jhub |  | ✓ | local: Globus |  | ✓ | [ use case ]  | coordination with WP5 |  ? |
+| CERIC   | E Coghetto | ✓ | ✓  |  | service migration | ✓ |  ?  | coordination with WP3  | ✓ |  |  | ✓ |  |  | ? |  |  | ? |   |  |  ? |
+| ELI   | T Ivanoaica  | ✓ | ✓  |  | service migration | ✓ |  ?  | coordination with WP3  | ✓ |  |  | ✓ |  |  | ? |  |  | ? |   |  |  ? |
+| EGI   |   | ✓ | ✓  |  | service migration | ✓ |  ?  | coordination with WP3  | ✓ |  |  | ✓ |  |  | ✓ |  |  | ✓ |   | coordination with WP5 | [as federated portal host]  |
+
+
+
 Upcoming deliverables & milestones: 
 * IMS4.3a KPI snapshot M30 (May 2021)
 * IMS4.4a PaN Portal v2.0 M33 (August 2021)
