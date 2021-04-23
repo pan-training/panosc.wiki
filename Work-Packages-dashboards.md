@@ -49,7 +49,7 @@ WP Leader: Fabio Dall'Antonia (Sandor and Hans have led this WP in the past)
 | ILL   | Jamie Hall             | ✓ |  |  |  |  |  |   |  |  |
 | ESS   | Lottie Greenwood       | ✓ |  |  |  |  |  |   |  |  |
 | XFEL  | F Dall'Antonia | ✓ | [ideally end 2021 / early 2022] | ✓ | ✓ | ✓ | Globus | ✓ |   |   |
-| CERIC | Emiliano Coghetto | ✓ |  |  |  |  |  |   |  |  |
+| CERIC | Marco De Simone / Emiliano Coghetto | ✓ |  |  |  |  |  |   |  |  |
 | ELI   | T Ivanoaica    | ✓ |  |  |  |  |  |   |  |  |
 | EGI   | ?              | ✓ |  |  |  |  |  |   |  |  |
 
@@ -64,7 +64,7 @@ Columns specify goals, not current status
 | ILL   | J Hall  | ✓ | ✓  |  | service migration | ✓ |  ?  | coordination with WP3  | ✓ | VISA/Guac |  | ✓ |  |  | ? |  |  | ? |   |  | ?  |
 | ESS   |   | ✓ | ✓  |  | service migration | ✓ |  ?  | coordination with WP3  | ✓ |  |  | ✓ |  |  | ? |  |  | ? |   |  |  ? |
 | XFEL  | F Dall'Antonia | ✓ | ✓ [end '21 / early '22] | demo + WIP | service migration | ✓ |  ?  | coordination with WP3  | ✓ | local: FastX |  | ✓ [Jhub-based] | local: Jhub |  | ✓ | local: Globus |  | ✓ | [ use case ]  | coordination with WP5 |  ? |
-| CERIC   | E Coghetto | ✓ | ✓  |  | service migration | ✓ |  ?  | coordination with WP3  | ✓ |  |  | ✓ |  |  | ? |  |  | ? |   |  |  ? |
+| CERIC   | M De Simone / E Coghetto | ✓ | ✓  |  | service migration | ✓ |  ?  | coordination with WP3  | ✓ |  |  | ✓ |  |  | ? |  |  | ? |   |  |  ? |
 | ELI   | T Ivanoaica  | ✓ | ✓  |  | service migration | ✓ |  ?  | coordination with WP3  | ✓ |  |  | ✓ |  |  | ? |  |  | ? |   |  |  ? |
 | EGI   |   | ✓ | ✓  |  | service migration | ✓ |  ?  | coordination with WP3  | ✓ |  |  | ✓ |  |  | ✓ |  |  | ✓ |   | coordination with WP5 | [as federated portal host]  |
 
