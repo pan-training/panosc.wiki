@@ -43,7 +43,7 @@ Upcoming deliverables & milestones:
 ## WP4 : Data Analysis Services
 WP Leader: Fabio Dall'Antonia (Sandor and Hans have led this WP in the past)
 
-| Partner | Correspondent | Pilot PaN Portal | PaN Portal v2 in use at site | PaN Portal includes Search API | PaN Portal includes Remote desktop | PaN Portal includes Jupyter | PaN Portal allows data transfer | PaN Portal includes simulation (WP5) | PaN Portal registered in EOSC | ? | 
+| Partner | Correspondent | Pilot PaN Portal | PaN Portal v2 in use at site | PaN Portal includes Search API | PaN Portal includes Remote desktop | PaN Portal includes Jupyter | PaN Portal allows data transfer | PaN Portal includes simulation (WP5) | PaN portal development | Number of people | 
 |------   | ------ |    ------ | ------ | ------ |   ------ |   ------ |  ------ |   ------ |  ------ | ------ | 
 | ESRF  | Thomas Vincent / Andy Gotz  | ✓ | planned for 8/21 | planned (currently none) | planned for 8/21 (currently guacamole) | currently jupyter-slurm | currently globus | currently OASYS | when in production |  |
 | ILL   | Jamie Hall             | ✓ |  |  |  |  |  |   |  |  |
