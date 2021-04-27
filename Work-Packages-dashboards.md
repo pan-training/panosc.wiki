@@ -43,9 +43,9 @@ Upcoming deliverables & milestones:
 ## WP4 : Data Analysis Services
 WP Leader: Fabio Dall'Antonia (Sandor and Hans have led this WP in the past)
 
-| Partner | Correspondent | Pilot PaN Portal | PaN Portal v2 in production at site by M42 | PaN Portal includes Search API | PaN Portal includes Remote desktop | PaN Portal includes Jupyter | PaN Portal allows data transfer | PaN Portal includes simulation (WP5) | PaN portal development | Number of people | 
+| Partner | Correspondent | Pilot PaN Portal | PaN Portal V2 in production at site (M42) | PaN Portal Search API | PaN Portal Remote desktop | PaN Portal Jupyter | PaN Portal data transfer | PaN Portal simulation (ViNyL - WP5) | Local PaN portal developments | Number of people | 
 |------   | ------ |    ------ | ------ | ------ |   ------ |   ------ |  ------ |   ------ |  ------ | ------ | 
-| ESRF  | Thomas Vincent / Andy Gotz  | ✓ | planned for 8/21 | currently test version | currently guacamole | currently jupyter-slurm | currently globus | currently OASYS | jupyter-slurm, h5web, jupyterlab-h5web, silx | 4 |
+| ESRF  | Thomas Vincent / Andy Gotz  | ✓ | YES planned for 8/21 | YES currently test version | YES currently guacamole | YES currently jupyter-slurm | YES currently globus | YES currently OASYS | jupyter-slurm, h5web, jupyterlab-h5web, silx | 4 |
 | ILL   | Jamie Hall             | ✓ |  |  |  |  |  |   |  |  |
 | ESS   | Lottie Greenwood       | ✓ |  |  |  |  |  |   |  |  |
 | XFEL  | F Dall'Antonia | ✓ | planned for end 2021 | planned (currently none) | currently FastX | jupyter-slurm (current) and/or K8s-based | Globus | currently SIMEX (not integrated yet, but planned) | Packages for Python/Jupyter  |  2  |
