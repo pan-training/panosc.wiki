@@ -47,7 +47,7 @@ WP Leader: Fabio Dall'Antonia (Sandor and Hans have led this WP in the past)
 |------   | ------ |    ------ | ------ | ------ |   ------ |   ------ |  ------ |   ------ |  ------ | ------ | 
 | ESRF  | Thomas Vincent / Andy Gotz  | ✓ | YES planned for 8/21 | YES currently test version | YES currently guacamole | YES currently jupyter-slurm | YES currently globus | YES currently OASYS | jupyter-slurm, h5web, jupyterlab-h5web, silx | 4 |
 | ILL   | Jamie Hall             | ✓ |  |  |  |  |  |   |  |  |
-| ESS   | Lottie Greenwood       | ✓ |  |  |  |  |  |   |  |  |
+| ESS   | Lottie Greenwood       | ✓ | planned before eoy 2021| planned | currently guacamole/vnc | currently both k8s&slurm based | planned | planned |  | 1 |
 | XFEL  | F Dall'Antonia | ✓ | planned for end 2021 | planned (currently none) | currently FastX | jupyter-slurm (current) and/or K8s-based | Globus | currently SIMEX (not integrated yet, but planned) | Packages for Python/Jupyter  |  2  |
 | CERIC | Marco De Simone / Emiliano Coghetto | ✓ |  |  |  |  |  |   |  |  |
 | ELI   | T Ivanoaica    | ✓ |  |  |  |  |  |   |  |  |
@@ -61,7 +61,7 @@ WP Leader: Fabio Dall'Antonia (Sandor and Hans have led this WP in the past)
 |  |  |  | aim | status | challenge | aim | status | challenge | aim | status | challenge | aim | status | challenge | aim | status | challenge | aim | status | challenge |   |
 | ESRF  | T Vincent, A Gotz | ✓ | ✓  |  | service migration | ✓ |  ?  | coordination with WP3  | ✓ |  |  | ✓ |  |  | ✓ |  |  | ✓ |   | coordination with WP5 | ?  |
 | ILL   | J Hall  | ✓ | ✓  |  | service migration | ✓ |  ?  | coordination with WP3  | ✓ | VISA/Guac |  | ✓ |  |  | ? |  |  | ? |   |  | ?  |
-| ESS   |   | ✓ | ✓  |  | service migration | ✓ |  ?  | coordination with WP3  | ✓ |  |  | ✓ |  |  | ? |  |  | ? |   |  |  ? |
+| ESS   | L Greenwood  | ✓ | ✓  | WIP | service migration | ✓ |  ?  | coordination with WP3  | ✓ | Local: VNC/Gauc |  | ✓ | Local: k8s/slurm based jhub |  | ✓ |  |  | ✓ | collecting usecases |  |  ? |
 | XFEL  | F Dall'Antonia | ✓ | ✓ [end '21 / early '22] | demo + WIP | service migration | ✓ |  ?  | coordination with WP3  | ✓ | local: FastX |  | ✓ [Jhub-based] | local: Jhub |  | ✓ | local: Globus |  | ✓ | [ use case ]  | coordination with WP5 |  ? |
 | CERIC   | M De Simone / E Coghetto | ✓ | ✓  |  | service migration | ✓ |  ?  | coordination with WP3  | ✓ |  |  | ✓ |  |  | ? |  |  | ? |   |  |  ? |
 | ELI   | T Ivanoaica  | ✓ | ✓  |  | service migration | ✓ |  ?  | coordination with WP3  | ✓ |  |  | ✓ |  |  | ? |  |  | ? |   |  |  ? |
