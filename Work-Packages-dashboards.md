@@ -51,7 +51,7 @@ WP Leader: Fabio Dall'Antonia (Sandor and Hans have led this WP in the past)
 | XFEL  | F Dall'Antonia | ✓ | planned for end 2021 | planned (currently none) | currently FastX | jupyter-slurm (current) and/or K8s-based | Globus | currently SIMEX (not integrated yet, but planned) | Packages for Python/Jupyter  |  2  |
 | CERIC | Marco De Simone / Emiliano Coghetto | ✓ |  |  |  |  |  |   |  |  |
 | ELI   | T Ivanoaica    | ✓ |  |  |  |  |  |   |  |  |
-| EGI   | ?              | ✓ |  |  |  |  |  |   |  |  |
+| Public Demonstrator  | ✓              | ✓ |  |  |  |  |  |   |  |  |
 
 
 [Extended version]
