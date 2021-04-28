@@ -24,18 +24,18 @@ Upcoming deliverables & milestones:
 ## WP3 : Data Catalog Services
 WP Leader: Tobias Richter
 
-| Partner | Correspondents | API defined | API end point | OAI-PMH | API Authentication | API integrated with data sources | Demonstrator | Test Harness | OpenAIRE compatibility | API in PaNOSC Portal | API registered in EOSC |
-|------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | 
-| ESRF  | A de Maria | ✓ | Yes, ✓ or NO |  |  |  |  |  |  |  |  | 
-| ILL   | S Caunt   | ✓ |  |  |  |  |  |  |  |  |  |
-| ESS   | T Richter | ✓ |  |  |  |  |  |  |  |  |  |
-| XFEL  | ?         | ✓ |  |  |  |  |  |  |  |  |  |
-| CERIC | ?         | ✓ |  |  |  |  |  |  |  |  |  |
-| ELI   | ?         | ✓ |  |  |  |  |  |  |  |  |  |
-| EGI   | ?         | ✓ |  |  |  |  |  |  |  |  |  |
+| Partner | Correspondents | API defined | API end point | API serving live data | API Authentication | API in PaNOSC Portal | API registered in EOSC | OAI-PMH | OAI-PMH serving live data | OpenAIRE compatibility | 
+|------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |  ------ |
+| ESRF  | A de Maria | ✓ | Yes, ✓ or NO |  |  |  |  |  |  |  |
+| ILL   | S Caunt   | ✓ |  |  |  |  |  |  |  |  |
+| ESS   | T Richter | ✓ | ✓ | ✓ |  |  |  | ✓ | ✓ | ✓ |   
+| XFEL  | ?         | ✓ |  |  |  |  |  |  |  |  |
+| CERIC | ?         | ✓ |  |  |  |  |  |  |  |  |
+| ELI   | ?         | ✓ |  |  |  |  |  |  |  |  |
+| EGI   | ?         | ✓ |  |  |  |  |  |  |  |  |
 
 Upcoming deliverables & milestones: 
-* D3.2 Demonstrator implementation M28 (March 2021)
+* D3.2 Demonstrator implementation M28 (March 2021)  ✓
 * MS3.3 Catalog Integration Best Practices Meeting M30 (May 2021)
 * D3.3 Catalog Service M40 (March 2022)
 
