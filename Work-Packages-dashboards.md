@@ -31,7 +31,7 @@ WP Leader: Tobias Richter
 | ESS   | T Richter | ✓ | ✓ | ✓ |  |  |  | ✓ | ✓ | ✓ |   
 | XFEL  | ?         | ✓ |  |  |  |  |  |  |  |  |
 | CERIC | ?         | ✓ |  |  |  |  |  |  |  |  |
-| ELI   | ?         | ✓ |  |  |  |  |  |  |  |  |
+| ELI   | L Schrettner| ✓ |  |  |  |  |  |  |  |  |
 | EGI   | ?         | ✓ |  |  |  |  |  |  |  |  |
 
 Upcoming deliverables & milestones: 
