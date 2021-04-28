@@ -49,7 +49,7 @@ WP Leader: Fabio Dall'Antonia (Sandor and Hans have led this WP in the past)
 | ILL                 | Jamie Hall                          | ✓                | Planned for autumn 2021                   | Production Search API deployed | Yes                       | Yes                                      | Yes                      | ---                                               | VISA and micro-service development           | 3                |   |
 | ESS   | Lottie Greenwood       | ✓ | planned before eoy 2021| planned | currently guacamole/vnc | currently both k8s&slurm based | planned | planned |  | 1 |
 | XFEL  | F Dall'Antonia | ✓ | planned for end 2021 | planned (currently none) | currently FastX | jupyter-slurm (current) and/or K8s-based | Globus | currently SIMEX (not integrated yet, but planned) | Packages for Python/Jupyter  |  2  |
-| CERIC | Marco De Simone / Emiliano Coghetto | ✓ |  |  |  |  |  |   |  |  |
+| CERIC | Marco De Simone / Emiliano Coghetto | ✓ |  planned before eoy 2021 |  |  |  |  |   |  |  |
 | ELI   | T Ivanoaica    | ✓ |  |  |  |  |  |   |  |  |
 | Public Demonstrator  | ✓              | ✓ |  |  |  |  |  |   |  |  |
 
