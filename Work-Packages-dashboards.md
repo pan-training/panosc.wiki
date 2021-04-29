@@ -168,7 +168,7 @@ WP Leader: Thomas Rod
 | ESS   | Thomas Rod             | ✓ |  |  |  |  |  |   |  | 
 | XFEL  | ?              | ✓ |  |  |  |  |  |   |  | 
 | CERIC | ?   | ✓ |  |  |  |  |  |   |  | 
-| ELI   | ?              | ✓ |  |  |  |  |  |   |  | 
+| ELI   | Florian Gliksohn/Teodor Ivanoaica | ✓ |  |  |  |  |  |   |  | 
 | EGI   | ?              | ✓ |  |  |  |  |  |   |  | 
 
 Upcoming deliverables & milestones: 
