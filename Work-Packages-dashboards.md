@@ -116,7 +116,7 @@ WP Leader: Jean-François Perrin
 | ESS   | ?              | ✓ |  |  |  |  |  |   |  | 
 | XFEL  | ?              | ✓ |  |  |  |  |  |   |  | 
 | CERIC | ?              | ✓ |  |  |  |  |  |   |  | 
-| ELI   | ?              | ✓ |  |  |  |  |  |   |  | 
+| ELI   | Teodor Ivanoaica| ✓ |  |  |  |  |  |   |  | 
 | EGI   | ?              | ✓ |  |  |  |  |  |   |  | 
 
 Upcoming deliverables & milestones: 
