@@ -161,14 +161,18 @@ and several Internal milestones:
 ## WP8 : Staff and User Training
 WP Leader: Thomas Holm Rod
 
-| Created content in pan-learning.org | Jupyter content created | pan-learning showcases Search API | pan-learning showcases PaN Portal | pan-learning showcases WP5's software | users attended school | At least 3 courses created | ? | 
-|    ------ | ------ | ------ |   ------ |   ------ |  ------ |   ------ | ------ | 
-| ✓ | ✓ Yes, ✓ or NO |  |  |  |  |  |  | 
-
+Task 8.1 Sustainability and maintainability - No due date 
+Task 8.2 Jupyter Integration - Done
+Task 8.3 Integrate ESFRIs in the e-learning virtual facility - Due by November 30, 2021
+Task 8.4 Staff training in e-learning platform - Due by May 31, 2022
+Task 8.5 Staff training in data stewardship - Due by July 31, 2021
+Task 8.6 Training materials to foster the uptake of PaNOSC services - Due by May 31, 2022
+Task 8.7 Introductory course to materials science LSFs in the European Research Area - Due by May 31, 2022
+Task 8.8 PaNOSC schools for students - Due by December 31, 2022
 
 | Partner | CERIC | EGI | ELI | ESRF | ESS | ILL | HZDR | Soleil | XFEL | 
-| ----- | ----- | ----- | ----- | ----- | ----- | ----- | -----| ----- |
-| Correspondant | Aljosa Hafner | ? | Florian Gliksohn/Teodor Ivanoaica | Marius Retegan | Thomas Holm Rod | Miguel Gonzalez | Oliver Knodel | Ana Valcarcel-Orti | Thomas Kluyver | 
+|   ---   |  ---  | --- | --- | ---  | --- | --- | ---  |  ---   | ---  |
+| Correspondant | Aljosa Hafner | Giuseppe Larocca | Florian Gliksohn/Teodor Ivanoaica | Marius Retegan | Thomas Holm Rod | Miguel Gonzalez | Oliver Knodel | Ana Valcarcel-Orti | Thomas Kluyver | 
 
 Upcoming deliverables & milestones: 
 * MS8.5 e-learning virtual facilities M36 (November 2021)
