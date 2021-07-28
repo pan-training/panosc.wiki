@@ -159,20 +159,17 @@ and several Internal milestones:
 ***
 
 ## WP8 : Staff and User Training
-WP Leader: Thomas Rod
+WP Leader: Thomas Holm Rod
 
-| Partner | Correspondent | Created content in pan-learning.org | Jupyter content created | pan-learning showcases Search API | pan-learning showcases PaN Portal | pan-learning showcases WP5's software | users attended school | At least 3 courses created | ? | 
-|------   | ------ |    ------ | ------ | ------ |   ------ |   ------ |  ------ |   ------ | ------ | 
-| ESRF  | ??      | ✓ | ✓ Yes, ✓ or NO |  |  |  |  |  |  | 
-| ILL   | ??             | ✓ |  |  |  |  |  |   |  | 
-| ESS   | Thomas Rod             | ✓ |  |  |  |  |  |   |  | 
-| XFEL  | ?              | ✓ |  |  |  |  |  |   |  | 
-| CERIC | ?   | ✓ |  |  |  |  |  |   |  | 
-| ELI   | Florian Gliksohn/Teodor Ivanoaica | ✓ |  |  |  |  |  |   |  | 
-| EGI   | ?              | ✓ |  |  |  |  |  |   |  | 
+| Created content in pan-learning.org | Jupyter content created | pan-learning showcases Search API | pan-learning showcases PaN Portal | pan-learning showcases WP5's software | users attended school | At least 3 courses created | ? | 
+|    ------ | ------ | ------ |   ------ |   ------ |  ------ |   ------ | ------ | 
+| ✓ | ✓ Yes, ✓ or NO |  |  |  |  |  |  | 
+
+
+| Partner | CERIC | EGI | ELI | ESRF | ESS | ILL | HZDR | Soleil | XFEL | 
+| Correspondant | Aljosa Hafner | ? | Florian Gliksohn/Teodor Ivanoaica | Marius Retegan | Thomas Holm Rod | Miguel Gonzalez | Oliver Knodel | Ana Valcarcel-Orti | Thomas Kluyver | 
 
 Upcoming deliverables & milestones: 
-* MS8.4 Jpyter integrated with e-learning platform M30 (May 2021)
 * MS8.5 e-learning virtual facilities M36 (November 2021)
 * D8.1 Report on lessons learned and future prospects for adopting best practices on data stewardship at PaNOSC facilities M32 (July 2021)
 * D8.2 Report on lessons learned adn future prospects for adopting e-learning platform at the PaNOSC facilities M42 (May 2022)
