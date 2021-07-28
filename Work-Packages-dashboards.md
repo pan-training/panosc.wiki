@@ -167,6 +167,7 @@ WP Leader: Thomas Holm Rod
 
 
 | Partner | CERIC | EGI | ELI | ESRF | ESS | ILL | HZDR | Soleil | XFEL | 
+| ----- | ----- | ----- | ----- | ----- | ----- | ----- | -----| ----- |
 | Correspondant | Aljosa Hafner | ? | Florian Gliksohn/Teodor Ivanoaica | Marius Retegan | Thomas Holm Rod | Miguel Gonzalez | Oliver Knodel | Ana Valcarcel-Orti | Thomas Kluyver | 
 
 Upcoming deliverables & milestones: 
