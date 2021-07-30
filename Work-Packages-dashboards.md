@@ -161,19 +161,27 @@ and several Internal milestones:
 ## WP8 : Staff and User Training
 WP Leader: Thomas Holm Rod
 
-| Project | Institute | Responsible | Status |
-| ------  | ------ | ------ | ------ |
-| T8.2 Jupyter Integration | | | | 
-| T8.3 ESFRI Integration | | | | 
-| T8.4 Staff training | | | | 
-| T8.5 Data stewardship | | | | 
-| T8.6 Training for uptake of PaNOSC services | | | SasView | 
-| T8.7 Material Science LSF | | | | 
-| T8.8 Hercules PaNOSC school | | | | 
+| Institute | Correspondent | Jupyter content created | Upload a course to PaN-training | Content showcasing WP5's software | Users attended school using PaN-learning | At least 3 courses created   |
+|    ---    |      ---      |  ---  |  ---  |  ---  |  ---  |  ---  |  
+| CERIC | Aljosa Hafner    |   |   |   |   |   |      
+| EGI   | Giuseppe Larocca |   |   |   |   |   | 
+| ELI   | Florian Gliksohn/Teodor Ivanoaica |   |   |   |   |   | 
+| ESRF  | Marius Retegan   |   |   |   |   |   | 
+| ESS   | Thomas Holm Rod  | ✓  |   | 2: Sasview & McStas  | IKON python (includes Scipp and McStas) and Sasview  |   | 
+| ILL   | Miguel Gonzalez  |   |   |   |   |   | 
+| HZDR  | Oliver Knodel    |   | ✓  |   |   |   | 
+| Soleil| Ana Valcarcel-Orti |   |   |   |   |   | 
+| XFEL  | Thomas Kluyver   |   |   |   |   |   | 
 
-| Partner | CERIC | EGI | ELI | ESRF | ESS | ILL | HZDR | Soleil | XFEL | 
-|   ---   |  ---  | --- | --- | ---  | --- | --- | ---  |  ---   | ---  |
-| Correspondant | Aljosa Hafner | Giuseppe Larocca | Florian Gliksohn/Teodor Ivanoaica | Marius Retegan | Thomas Holm Rod | Miguel Gonzalez | Oliver Knodel | Ana Valcarcel-Orti | Thomas Kluyver | 
+| Tasks | Institute Responsible | Status |
+| ------  | ------ | ------ |
+| T8.2 Jupyter Integration | ESS | ✓ Done | 
+| T8.3 ESFRI Integration | | | 
+| T8.4 Staff training | ESS | Train the trainers workshop carried out. | 
+| T8.5 Data stewardship | Eli? | | 
+| T8.6 Training for uptake of PaNOSC services | | ✓ SasView | 
+| T8.7 Material Science LSF | | | 
+| T8.8 Hercules PaNOSC school | ESRF | In Progress | 
 
 Upcoming deliverables & milestones: 
 * MS8.5 e-learning virtual facilities M36 (November 2021)
